@@ -87,9 +87,7 @@ def test_greeting_edit_is_stored_outside_the_graph(
         headers=HEADERS,
         json={"action": "edit", "greeting": "Dzień dobry Pani Aniu,"},
     )
-    assert (
-        r.status_code == 200 and r.json()["document"]["greeting"] == "Dzień dobry Pani Aniu,"
-    )
+    assert r.status_code == 200 and r.json()["document"]["greeting"] == "Dzień dobry Pani Aniu,"
     assert (
         client.get(f"/orders/{oid}/message", headers=HEADERS)
         .json()["text"]
