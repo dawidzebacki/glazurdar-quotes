@@ -664,3 +664,14 @@ def test_pdf_has_no_zero_quantity_rows(s02: Fx) -> None:
     with_zero = quote.model_copy(update={"lines": [*quote.lines, ghost]})
     doc = build_document(with_zero, spec, cat, RenderConfig(), CLIENT, DocumentOptions())
     assert "Pozycja zerowa" not in [r.name for g in doc.groups for r in g.rows]
+
+
+def test_job_type_from_bathroom_only_items_when_the_model_gave_no_rooms(s02: Fx) -> None:
+    from core.domain.jobtype import infer_job_type
+
+    _cat, spec, _quote = s02
+    assert any(i.code == "odplyw_liniowy" for i in spec.scope)
+    assert infer_job_type(spec.model_copy(update={"rooms": ()})) == "lazienka"
+    # Without a bathroom-only item and without rooms nothing is guessed.
+    floor_only = tuple(i for i in spec.scope if i.code in {"plytki_podloga", "gruntowanie"})
+    assert infer_job_type(spec.model_copy(update={"rooms": (), "scope": floor_only})) == "inne"

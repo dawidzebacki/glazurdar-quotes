@@ -16,8 +16,10 @@ die() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
 make_env() {
   [ -f .env.local ] && return
   local web=../apps/web/.env.local
-  [ -f "$web" ] || die "apps/web/.env.local not found (Google client id/secret and ALLOWED_EMAILS are taken from it)"
-  get() { grep -E "^$1=" "$web" | head -1 | cut -d= -f2- | tr -d '\r'; }
+  # Local mode signs in without Google: only ALLOWED_EMAILS matters (env var, or apps/web/.env.local).
+  get() { { [ -f "$web" ] && grep -E "^$1=" "$web" | head -1 | cut -d= -f2- | tr -d '\r'; } || true; }
+  local mail="${ALLOWED_EMAILS:-$(get ALLOWED_EMAILS)}"
+  [ -n "$mail" ] || die "set ALLOWED_EMAILS=<your address> (env var) or put it in apps/web/.env.local"
   local key; key="$(python -c 'from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())' 2>/dev/null \
     || docker run --rm python:3.12-slim sh -c 'pip -q install cryptography >/dev/null 2>&1 && python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"')"
   {
@@ -26,9 +28,9 @@ make_env() {
     echo "ACME_EMAIL=local@example.invalid"
     echo "LOCAL_PORT=$PORT"
     echo "AUTH_SECRET=$(openssl rand -base64 32)"
-    echo "AUTH_GOOGLE_ID=$(get AUTH_GOOGLE_ID)"
-    echo "AUTH_GOOGLE_SECRET=$(get AUTH_GOOGLE_SECRET)"
-    echo "ALLOWED_EMAILS=$(get ALLOWED_EMAILS)"
+    echo "AUTH_GOOGLE_ID=unused-in-local-mode"
+    echo "AUTH_GOOGLE_SECRET=unused-in-local-mode"
+    echo "ALLOWED_EMAILS=$mail"
     echo "API_TOKEN=$(openssl rand -hex 24)"
     echo "CLIENT_DATA_KEY=$key"
     echo "POSTGRES_PASSWORD=$(openssl rand -hex 24)"

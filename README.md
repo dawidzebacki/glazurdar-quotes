@@ -41,6 +41,7 @@ inquiry text ──▶ redact PII ──▶ extract (LLM → JobSpec) ──▶ 
 | `apps/web` | Next.js panel: paste an inquiry, review, edit, export |
 | `eval/` | Eval harness, 20 synthetic cases, recorded model answers (cassettes), reports |
 | `deploy/` | Docker Compose, Caddy, backup and restore scripts |
+| `desktop/` | One-click Windows launcher (PowerShell): start, stop, update, daily encrypted backups, desktop shortcut. The panel can run on a single PC with a local model |
 | `rates.example.yaml` | **Synthetic** rates. Real rates are a private business asset and live outside the repo |
 
 ## Evals and CI gates

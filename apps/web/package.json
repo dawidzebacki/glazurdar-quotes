@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start -p 3000",
     "typecheck": "tsc --noEmit",
-    "test": "node --test lib/allowlist.test.ts lib/edits.test.ts lib/format.test.ts",
+    "test": "node --test lib/allowlist.test.ts lib/localmode.test.ts lib/edits.test.ts lib/format.test.ts",
     "lint": "next lint"
   },
   "dependencies": {

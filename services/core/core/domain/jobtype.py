@@ -9,6 +9,19 @@ from core.domain.models import JobSpec, JobType
 _WET = ("łazien", "lazien", "wc", "toalet")
 _FLOOR_ONLY = {"winyl_klejony", "panele_klik", "jodelka_laminat", "jodelka_winyl", "wylewka",
                 "posadzka_szpachla", "listwy_mdf", "listwy_pcv"}  # fmt: skip
+# Items that only exist in a bathroom. A small local model often returns no rooms at all, so these
+# decide the type when the rooms are missing (deterministic, not a model guess).
+_BATHROOM_ONLY = {
+    "odplyw_liniowy",
+    "montaz_kabiny",
+    "montaz_brodzika",
+    "spadki_prysznic",
+    "stelaz_wc",
+    "montaz_wanny_wolnostojacej",
+    "demontaz_wanny",
+    "bialy_montaz_lazienka",
+    "bateria_podtynkowa",
+}
 PHRASE: dict[str, str] = {
     "lazienka": "remontu łazienki",
     "mieszkanie": "wykończenia mieszkania",
@@ -34,6 +47,8 @@ def infer_job_type(spec: JobSpec) -> JobType:
             return "kuchnia"
         if "balkon" in n or "taras" in n:
             return "balkon"
+    if not spec.rooms and any(i.code in _BATHROOM_ONLY for i in spec.scope):
+        return "lazienka"
     if spec.scope and all(i.code in _FLOOR_ONLY for i in spec.scope):
         return "podlogi"
     return "inne"

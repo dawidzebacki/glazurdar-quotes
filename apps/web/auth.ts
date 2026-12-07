@@ -2,13 +2,30 @@ import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
 import Google from "next-auth/providers/google";
 import { isAllowed } from "@/lib/allowlist";
+import { localModeEnabled, localUserEmail } from "@/lib/localmode";
 
 export const devLoginEnabled =
   process.env.AUTH_DEV_LOGIN === "1" && process.env.NODE_ENV !== "production";
 
+export const localMode = localModeEnabled(process.env);
+
 export const { handlers, auth, signIn, signOut } = NextAuth({
   providers: [
-    Google,
+    ...(localMode ? [] : [Google]),
+    // One button, no password: the panel listens on 127.0.0.1 of the user's own PC (see lib/localmode.ts).
+    ...(localMode
+      ? [
+          Credentials({
+            id: "local",
+            name: "Tryb lokalny",
+            credentials: {},
+            authorize: async () => {
+              const email = localUserEmail(process.env.ALLOWED_EMAILS);
+              return email ? { id: email, email } : null;
+            },
+          }),
+        ]
+      : []),
     ...(devLoginEnabled
       ? [
           Credentials({

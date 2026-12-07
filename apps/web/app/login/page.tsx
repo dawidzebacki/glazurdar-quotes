@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { auth, devLoginEnabled, signIn } from "@/auth";
+import { auth, devLoginEnabled, localMode, signIn } from "@/auth";
 
 export default async function LoginPage({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const session = await auth();
@@ -9,16 +9,31 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
     <main style={{ maxWidth: 420, marginTop: "12vh" }}>
       <div className="card stack">
         <h1>Glazur-Dar · wyceny</h1>
-        <p className="note">Panel jest prywatny. Zaloguj się kontem Google, które jest na liście dostępu.</p>
+        <p className="note">
+          {localMode
+            ? "Panel działa na tym komputerze. Kliknij, żeby wejść."
+            : "Panel jest prywatny. Zaloguj się kontem Google, które jest na liście dostępu."}
+        </p>
         {error && <p className="err">Logowanie nie powiodło się. Ten adres nie ma dostępu.</p>}
-        <form
-          action={async () => {
-            "use server";
-            await signIn("google", { redirectTo: "/" });
-          }}
-        >
-          <button type="submit">Zaloguj przez Google</button>
-        </form>
+        {localMode ? (
+          <form
+            action={async () => {
+              "use server";
+              await signIn("local", { redirectTo: "/" });
+            }}
+          >
+            <button type="submit">Wejdź do panelu</button>
+          </form>
+        ) : (
+          <form
+            action={async () => {
+              "use server";
+              await signIn("google", { redirectTo: "/" });
+            }}
+          >
+            <button type="submit">Zaloguj przez Google</button>
+          </form>
+        )}
         {devLoginEnabled && (
           <form
             className="stack"
