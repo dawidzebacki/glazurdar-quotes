@@ -1,0 +1,556 @@
+{
+  "case_id": "S11",
+  "title": "Email: projekt projektanta + wizualizacje, 120x120, mozaika, pilny termin, Sopot",
+  "tests": [
+    "profil premium (projekt + wizualizacje + wielki format + pilny termin)",
+    "modyfikatory large_format i mosaic",
+    "rozbicie plytki_sciana na dwie linie",
+    "szlif_45"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nzwracam się z prośbą o wycenę remontu łazienki w apartamencie w Sopocie. Mamy kompletny projekt wnętrza od architekt Katarzyny Lis wraz z wizualizacjami (PDF w załączniku). Łazienka 2,5 x 2,2 m. Płytki wielkoformatowe 120x120 na podłodze i na ścianach strefy prysznica (do sufitu), dekoracyjny pas mozaiki 30 cm na ścianie za umywalką, odpływ liniowy, walk-in ze szkłem, WC podwieszane w zabudowie, bateria podtynkowa, nisza z LED. Ważne są idealnie równe fugi i spasowanie narożników na ukos.\n\nZależy nam na czasie, chcemy zacząć jak najszybciej, najlepiej od przyszłego tygodnia, bo za 5 tygodni mamy gości. Materiały zamówione, dostawa w tym tygodniu.\n\nPozdrawiam\nPiotr Jankowski\ntel. +48 500 000 105\np.jankowski@example.com",
+    "attachments_described": [
+      "projekt wnętrza (PDF) z rzutami, rozwinięciami ścian i wymiarami",
+      "wizualizacje 3D łazienki (4 widoki)",
+      "rozpiska płytek: 120x120 podłoga i ściany, mozaika 30 cm pas"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Piotr Jankowski <p.jankowski@example.com>"
+    ],
+    "signature": [
+      "Katarzyna Lis"
+    ],
+    "phones": [
+      "+48 500 000 105"
+    ],
+    "emails": [
+      "p.jankowski@example.com"
+    ]
+  },
+  "location": {
+    "city": "Sopot",
+    "district": "Sopot",
+    "distance_km": 15
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": true,
+    "visualisations": true,
+    "urgency": "ASAP, goście za 5 tygodni",
+    "purpose": "own",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "brak sygnalu, wysoki standard",
+    "profile_expected": "premium"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 5.5,
+      "dims": {
+        "width_m": 2.5,
+        "depth_m": 2.2,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 34.8,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L02",
+      "code": "plytki_podloga",
+      "qty": 5.5,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "120x120"
+    },
+    {
+      "id": "L03",
+      "code": "plytki_sciana",
+      "qty": 12.69,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "120x120, 2 sciany strefy prysznica pelna wysokosc"
+    },
+    {
+      "id": "L04",
+      "code": "plytki_sciana",
+      "qty": 0.75,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "pas mozaiki 0.3 m x 2.5 m (akcent)"
+    },
+    {
+      "id": "L05",
+      "code": "szlif_45",
+      "qty": 5.0,
+      "unit": "mb",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "krawedzie wnek i naroza zewnetrzne wg projektu"
+    },
+    {
+      "id": "L06",
+      "code": "polka_w_scianie",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "nisza w strefie prysznica wg projektu"
+    },
+    {
+      "id": "L07",
+      "code": "hydroizolacja",
+      "qty": 12.5,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica ~7.0"
+    },
+    {
+      "id": "L08",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "wg projektu"
+    },
+    {
+      "id": "L09",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "wg projektu"
+    },
+    {
+      "id": "L10",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "szklo wg projektu"
+    },
+    {
+      "id": "L11",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "wg projektu"
+    },
+    {
+      "id": "L12",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "zabudowa stelaza i zabudowa szafki"
+    },
+    {
+      "id": "L13",
+      "code": "bateria_podtynkowa",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "bateria podtynkowa prysznicowa wg projektu"
+    },
+    {
+      "id": "L14",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L15",
+      "code": "punkt_wodkan",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "prysznic + umywalka (korekta pod podtynkowe)"
+    },
+    {
+      "id": "L16",
+      "code": "punkt_el_przerobka",
+      "qty": 3,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "oswietlenie wg projektu"
+    },
+    {
+      "id": "L17",
+      "code": "lampa",
+      "qty": 4,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "4 spoty/oprawy wg projektu"
+    },
+    {
+      "id": "L18",
+      "code": "led_profil",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "lustro + nisza wg projektu"
+    },
+    {
+      "id": "L19",
+      "code": "drzwiczki_rewizyjne",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "rewizja stelaza, wg projektu"
+    },
+    {
+      "id": "L20",
+      "code": "otwor_w_plytce",
+      "qty": 5,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "otwory w wielkim formacie"
+    },
+    {
+      "id": "L21",
+      "code": "gladz",
+      "qty": 11.1,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany bez plytek 11.1"
+    },
+    {
+      "id": "L22",
+      "code": "malowanie_2x",
+      "qty": 15.85,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany bez plytek minus mozaika + sufit"
+    },
+    {
+      "id": "L23",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [
+    {
+      "modifier": "large_format",
+      "applies_to_line_ids": [
+        "L02",
+        "L03"
+      ],
+      "reason": "Dluzszy bok plytki >= 100 cm (large_format x1.25)."
+    },
+    {
+      "modifier": "mosaic",
+      "applies_to_line_ids": [
+        "L04"
+      ],
+      "reason": "Mozaika (mosaic x1.60)."
+    },
+    {
+      "modifier": "profile_premium",
+      "applies_to_line_ids": [],
+      "reason": "Profil premium: x1.15 na wszystkie linie (projekt + wizualizacje + duzy format + pilny termin)."
+    }
+  ],
+  "expected_assumptions": [
+    {
+      "rule": "large_format",
+      "text_for_client": "Płytki 120x120: dopłata za duży format na podłodze i ścianach.",
+      "reason": "Długi bok >= 100 cm."
+    },
+    {
+      "rule": "mosaic",
+      "text_for_client": "Pas mozaiki liczony ze stawką za mozaikę.",
+      "reason": "Klient: pas mozaiki 30 cm."
+    },
+    {
+      "rule": "walkin_linear",
+      "text_for_client": "Spadki, odpływ liniowy i hydroizolacja strefy prysznica.",
+      "reason": "Walk-in z odpływem liniowym."
+    },
+    {
+      "rule": "mitres",
+      "text_for_client": "Szlifowanie krawędzi pod 45 stopni na narożnikach wg projektu (ok. 5 mb).",
+      "reason": "Klient wymaga spasowania narożników na ukos."
+    },
+    {
+      "rule": "developer_state",
+      "text_for_client": "Bez prac rozbiórkowych.",
+      "reason": "Brak informacji o starej łazience, mieszkanie nowe/apartament."
+    }
+  ],
+  "expected_open_questions": [
+    "Jaki jest dokładny stan budynku (nowy czy po remoncie)? Czy są stare płytki?",
+    "Ile szlifów 45 stopni przewiduje projekt (dokładny rozkład w PDF)?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "premium",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 34.8,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 320.16
+      },
+      {
+        "id": "L02",
+        "code": "plytki_podloga",
+        "qty": 5.5,
+        "unit_rate": 190,
+        "modifier_factor": 1.25,
+        "profile_multiplier": 1.15,
+        "value": 1502.19
+      },
+      {
+        "id": "L03",
+        "code": "plytki_sciana",
+        "qty": 12.69,
+        "unit_rate": 170,
+        "modifier_factor": 1.25,
+        "profile_multiplier": 1.15,
+        "value": 3101.12
+      },
+      {
+        "id": "L04",
+        "code": "plytki_sciana",
+        "qty": 0.75,
+        "unit_rate": 170,
+        "modifier_factor": 1.6,
+        "profile_multiplier": 1.15,
+        "value": 234.6
+      },
+      {
+        "id": "L05",
+        "code": "szlif_45",
+        "qty": 5.0,
+        "unit_rate": 110,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 632.5
+      },
+      {
+        "id": "L06",
+        "code": "polka_w_scianie",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 517.5
+      },
+      {
+        "id": "L07",
+        "code": "hydroizolacja",
+        "qty": 12.5,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 646.88
+      },
+      {
+        "id": "L08",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 517.5
+      },
+      {
+        "id": "L09",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 460.0
+      },
+      {
+        "id": "L10",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 632.5
+      },
+      {
+        "id": "L11",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 690.0
+      },
+      {
+        "id": "L12",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 920.0
+      },
+      {
+        "id": "L13",
+        "code": "bateria_podtynkowa",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 460.0
+      },
+      {
+        "id": "L14",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 920.0
+      },
+      {
+        "id": "L15",
+        "code": "punkt_wodkan",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 805.0
+      },
+      {
+        "id": "L16",
+        "code": "punkt_el_przerobka",
+        "qty": 3,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 414.0
+      },
+      {
+        "id": "L17",
+        "code": "lampa",
+        "qty": 4,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 552.0
+      },
+      {
+        "id": "L18",
+        "code": "led_profil",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 805.0
+      },
+      {
+        "id": "L19",
+        "code": "drzwiczki_rewizyjne",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 230.0
+      },
+      {
+        "id": "L20",
+        "code": "otwor_w_plytce",
+        "qty": 5,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 373.75
+      },
+      {
+        "id": "L21",
+        "code": "gladz",
+        "qty": 11.1,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 765.9
+      },
+      {
+        "id": "L22",
+        "code": "malowanie_2x",
+        "qty": 15.85,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 455.69
+      },
+      {
+        "id": "L23",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.15,
+        "value": 230.0
+      }
+    ],
+    "labour": 16186.29,
+    "discount": 0.0,
+    "trips": 6,
+    "logistics": 360,
+    "total_unrounded": 16546.29,
+    "total": 16550,
+    "price_band_pln": [
+      14895,
+      19032
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

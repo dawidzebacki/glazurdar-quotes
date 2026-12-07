@@ -1,0 +1,325 @@
+# SYNTHETIC example rates. Perturbed, not copied. Safe to commit.
+# Real rates live in rates.private.yaml (gitignored). Same schema.
+
+version: 1
+currency: PLN
+region: Example region
+profiles:
+  standard:
+    multiplier: 1.0
+  premium:
+    multiplier: 1.1
+defaults:
+  wall_height_m: 2.7
+  door_opening_m2: 1.6
+  tile_waste_pct: 10
+  tile_waste_pct_pattern: 15
+  total_rounding_pln: 50
+  total_rounding_mode: down   # never above the exact sum, in the client's favour
+discounts:
+  volume:
+  - labour_above: 15000
+    pct: 4
+logistics:
+  per_trip_pln: 50
+  trips_rule: max(2, ceil(labour / 2500))
+travel:
+  included_regions: ["Trójmiasto", "Słupsk"]
+  outside_flat_per_work_day_pln: null
+  confirm: true
+  note: "Synthetic example. Not priced yet."
+materials_policy:
+  settled_by_receipts: true
+  store_discount_pct: 10
+modifiers:
+  large_format:
+    applies_to:
+    - tiles
+    when: long_side_cm >= 100
+    factor: 1.2
+  pattern_tiles:
+    applies_to:
+    - tiles
+    when: herringbone or diagonal
+    factor: 1.35
+  mosaic:
+    applies_to:
+    - tiles
+    when: mosaic
+    factor: 1.5
+  no_lift_demolition:
+    applies_to:
+    - demolition
+    when: floor >= 2 and no lift
+    factor: 1.1
+items:
+- code: gruntowanie
+  name: Gruntowanie ścian, sufitów, posadzek
+  unit: m2
+  standard: 7
+  client_phrase_acc: przygotowanie podłoża
+- code: przygotowanie_scian
+  name: Szlif i zaprawki tynku pod malowanie
+  unit: m2
+  standard: 13
+  client_phrase_acc: przygotowanie ścian
+- code: gladz
+  name: Gładź gipsowa ze szlifowaniem
+  unit: m2
+  standard: 64
+  client_phrase_acc: gładź ścian
+- code: malowanie_2x
+  name: Malowanie dwukrotne na gotowo
+  unit: m2
+  standard: 23
+  rate_label: Malowanie sufitów
+  rate_note: cena za samo malowanie, bez gładzi
+  client_phrase_acc: malowanie
+- code: skuwanie_plytek
+  name: Skucie płytek z wyniesieniem gruzu
+  unit: m2
+  standard: 84
+  category: demolition
+  client_phrase_acc: skucie płytek
+- code: wywoz_gruzu
+  name: Wywóz gruzu
+  unit: kpl
+  standard: 350
+  category: demolition
+  client_phrase_acc: wywóz gruzu
+- code: zabezpieczenie_schodow
+  name: Zabezpieczenie schodów i ciągów
+  unit: kpl
+  standard: 285
+- code: plytki_podloga
+  name: Układanie płytek na podłodze (do 60x60)
+  unit: m2
+  standard: 170
+  category: tiles
+  client_phrase_acc: układanie płytek na podłodze
+- code: plytki_sciana
+  name: Układanie płytek na ścianie (do 60x60)
+  unit: m2
+  standard: 165
+  category: tiles
+  client_phrase_acc: układanie płytek na ścianach
+- code: szlif_45
+  name: Szlifowanie krawędzi płytek pod 45°
+  unit: mb
+  standard: 125
+- code: otwor_w_plytce
+  name: Otwór koronką w gresie
+  unit: szt
+  standard: 54
+- code: silikonowanie
+  name: Silikonowanie (narożniki, odpływ, kabina)
+  unit: kpl
+  standard: 185
+- code: pas_nad_blatem
+  name: Płytki nad blatem kuchennym
+  unit: kpl
+  standard: 685
+  client_phrase_acc: płytki nad blatem kuchennym
+- code: polka_w_scianie
+  name: Półka/nisza GK z hydroizolacją i płytkami
+  unit: szt
+  standard: 385
+  client_phrase_acc: półkę lub niszę w ścianie
+- code: drzwiczki_rewizyjne
+  name: Otwór rewizyjny na wymiar
+  unit: szt
+  standard: 190
+- code: hydroizolacja
+  name: Hydroizolacja (folia w płynie, taśmy, narożniki)
+  unit: m2
+  standard: 52
+  client_phrase_acc: pełną hydroizolację
+- code: odplyw_liniowy
+  name: Montaż odpływu liniowego
+  unit: szt
+  standard: 535
+  client_phrase_acc: montaż odpływu liniowego
+- code: spadki_prysznic
+  name: Wykonanie spadków strefy prysznica
+  unit: kpl
+  standard: 435
+  client_phrase_acc: wykonanie spadków strefy prysznica
+- code: zabudowa_plyty
+  name: Zabudowa płytami (Ultrament/GK)
+  unit: kpl
+  standard: 870
+  client_phrase_acc: zabudowę z płyt
+- code: balkon_komplet
+  name: 'Balkon: grunt, hydroizolacja, płytki, fuga'
+  unit: m2
+  standard: 305
+  client_phrase_acc: kompleksowy remont balkonu
+- code: stelaz_wc
+  name: Montaż i podłączenie stelaża WC
+  unit: szt
+  standard: 530
+  client_phrase_acc: zabudowę stelaża WC
+- code: punkt_wodkan
+  name: Przeróbka punktu wod-kan z bruzdą
+  unit: pkt
+  standard: 415
+  client_phrase_acc: przeróbkę punktu wod-kan
+- code: przeniesienie_pralki
+  name: Przeniesienie odpływu i zasilania pralki
+  unit: kpl
+  standard: 520
+  client_phrase_acc: przeniesienie podłączenia pralki
+- code: bateria_podtynkowa
+  name: Osadzenie baterii podtynkowej
+  unit: szt
+  standard: 430
+  client_phrase_acc: osadzenie baterii podtynkowej
+- code: bialy_montaz_lazienka
+  name: Biały montaż łazienki (WC, umywalka, baterie, szafka)
+  unit: kpl
+  standard: 685
+  client_phrase_acc: biały montaż łazienki
+- code: montaz_kabiny
+  name: Montaż kabiny / ścianki walk-in
+  unit: szt
+  standard: 590
+  client_phrase_acc: montaż kabiny prysznicowej
+- code: grzejnik_elektryczny
+  name: Przewieszenie grzejnika elektrycznego
+  unit: szt
+  standard: 95
+  client_phrase_acc: przewieszenie grzejnika elektrycznego
+- code: punkt_el_przerobka
+  name: Przeróbka punktu elektrycznego
+  unit: pkt
+  standard: 95
+  client_phrase_acc: przeróbkę punktów elektrycznych
+- code: punkt_el_nowy
+  name: Nowy punkt / przeniesienie z bruzdą
+  unit: pkt
+  standard: 225
+  client_phrase_acc: nowe punkty elektryczne
+- code: osprzet_bialy_montaz
+  name: Montaż gniazda/łącznika z ramką
+  unit: szt
+  standard: 22
+  client_phrase_acc: montaż osprzętu elektrycznego
+- code: lampa
+  name: Montaż lampy / plafonu
+  unit: szt
+  standard: 105
+  client_phrase_acc: montaż oświetlenia
+- code: led_profil
+  name: Profil LED z zasilaniem
+  unit: kpl
+  standard: 305
+  client_phrase_acc: montaż profilu LED
+- code: szyna_karniszowa
+  name: Szyna sufitowa z maskownicą
+  unit: kpl
+  standard: 190
+  client_phrase_acc: montaż szyny sufitowej
+- code: posadzka_szpachla
+  name: Szlif mleczka, grunt, szpachla na zero
+  unit: m2
+  standard: 30
+  client_short_name: szlif i szpachlowanie
+  client_short_name_acc: szlif i szpachlowanie
+  client_phrase_acc: szlif i szpachlowanie posadzki
+- code: wylewka
+  name: Wylewka samopoziomująca cienkowarstwowa
+  unit: m2
+  standard: 60
+  client_short_name: wylewka samopoziomująca
+  client_short_name_acc: wylewkę samopoziomującą
+  client_phrase_acc: wylewkę samopoziomującą
+- code: winyl_klejony
+  name: Winyl klejony LVT dryback
+  unit: m2
+  standard: 83
+  client_phrase_acc: położenie podłogi winylowej
+- code: panele_klik
+  name: Panele na klik z podkładem
+  unit: m2
+  standard: 48
+  client_phrase_acc: montaż paneli podłogowych
+- code: jodelka_laminat
+  name: Panele laminowane w jodełkę z podkładem
+  unit: m2
+  standard: 73
+  client_phrase_acc: montaż paneli w jodełkę
+- code: jodelka_winyl
+  name: Winyl w jodełkę
+  unit: m2
+  standard: 104
+  client_phrase_acc: położenie winylu w jodełkę
+- code: listwy_mdf
+  name: Listwy przypodłogowe MDF z akrylowaniem
+  unit: mb
+  standard: 32
+  client_phrase_acc: montaż listew przypodłogowych
+- code: listwy_pcv
+  name: Listwy przypodłogowe PCV
+  unit: mb
+  standard: 27
+  client_phrase_acc: montaż listew przypodłogowych
+- code: gzymsy_montaz
+  name: Montaż gzymsów z akrylowaniem
+  unit: mb
+  standard: 35
+  client_phrase_acc: montaż gzymsów
+- code: gzymsy_malowanie
+  name: Malowanie gzymsów 2x
+  unit: mb
+  standard: 17
+  client_phrase_acc: malowanie gzymsów
+- code: tapeta_zywica
+  name: Tapeta dekoracyjna z powłoką żywiczną
+  unit: kpl
+  standard: 1160
+  client_phrase_acc: tapetę dekoracyjną z powłoką żywiczną
+- code: drzwi_montaz
+  name: Montaż drzwi wewnętrznych
+  unit: szt
+  standard: 485
+  client_phrase_acc: montaż drzwi wewnętrznych
+- code: kuchnia_meble
+  name: Montaż zabudowy kuchennej (paczkowej)
+  unit: mb
+  standard: 765
+  option_phrase: zamontować zabudowę kuchenną
+  client_phrase_acc: montaż zabudowy kuchennej
+- code: wyrownanie_scian
+  name: Wyrównanie ścian (tynk, gładź wyrównująca)
+  unit: m2
+  standard: 59
+  client_phrase_acc: wyrównanie ścian
+- code: montaz_wanny_wolnostojacej
+  name: Montaż wanny wolnostojącej
+  unit: szt
+  standard: 595
+  client_phrase_acc: montaż wanny wolnostojącej
+- code: montaz_brodzika
+  name: Montaż brodzika
+  unit: szt
+  standard: 340
+  client_phrase_acc: montaż brodzika
+- code: demontaz_wanny
+  name: Demontaż wanny
+  unit: szt
+  standard: 165
+  client_phrase_acc: demontaż wanny
+materials_consumption:
+  klej_kg_per_m2:
+    up_to_60: 4.5
+    large_format: 6.5
+  fuga_kg_per_m2: 0.5
+  grunt_l_per_m2: 0.15
+  hydroizolacja_kg_per_m2: 1.4
+terms:
+- "Wycena dotyczy wyłącznie robocizny."
+- "Materiały i chemię budowlaną rozliczamy według paragonów, z 10% rabatem sklepu budowlanego."
+- "Logistyka i transport materiałów: jedna stała pozycja w wycenie."
+- "Brak zaliczek. Płatność etapami po odbiorze wykonanych prac."
+- "Wycena opiera się na przyjętych założeniach. Jeśli któreś się nie zgadza, prosimy o informację."
+- "Ostateczne rozliczenie według obmiaru po wykonaniu prac."

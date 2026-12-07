@@ -1,0 +1,188 @@
+{
+  "case_id": "S10",
+  "title": "Email: aneks do trwajacej umowy, polki z LED, gniazdo, LED pod szafka",
+  "tests": [
+    "aneks (dokument dodatkowy do istniejacej umowy)",
+    "male prace dodatkowe",
+    "logistyka minimum 2 dojazdy",
+    "led_profil, polka_w_scianie"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry Panie Dariuszu,\n\nw nawiązaniu do naszej umowy na remont łazienki (jesteście u nas od poniedziałku): chcielibyśmy dołożyć kilka rzeczy zanim zamkniecie ściany. 1) dwie półki w prysznicu (wnęki), podświetlone LED, 2) dodatkowe gniazdo przy lustrze, 3) podświetlenie LED pod szafką umywalkową. Proszę o wycenę dodatkową jako aneks.\n\nPozdrawiamy\nJoanna Mazur\n+48 500 000 104",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Joanna Mazur"
+    ],
+    "signature": [
+      "Dariusz"
+    ],
+    "phones": [
+      "+48 500 000 104"
+    ],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Morena",
+    "distance_km": 12
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "w trakcie prac, trzeba zdecydować zanim zamkną ściany",
+    "purpose": "own",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": null,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      },
+      "note": "Lazienka w trakcie remontu. Wymiary w umowie glownej."
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "polka_w_scianie",
+      "qty": 2,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2 polki w strefie prysznica z plytkami i hydroizolacja"
+    },
+    {
+      "id": "L02",
+      "code": "led_profil",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "LED w polkach (krotkie odcinki)",
+      "note": "Stawka katalogowa 350 dla kpl; krotki profil ('150 krotki') do potwierdzenia."
+    },
+    {
+      "id": "L03",
+      "code": "punkt_el_nowy",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "dodatkowe gniazdo przy lustrze"
+    },
+    {
+      "id": "L04",
+      "code": "osprzet_bialy_montaz",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "montaz gniazda z ramka"
+    },
+    {
+      "id": "L05",
+      "code": "led_profil",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "LED pod szafka podumywalkowa"
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "annex",
+      "text_for_client": "Wycena dotyczy prac dodatkowych (aneks), nie obejmuje zakresu z umowy głównej.",
+      "reason": "Klient wprost pisze o dodatkowych pracach."
+    },
+    {
+      "rule": "lit_shelves",
+      "text_for_client": "Półki: wnęki z hydroizolacją i płytkami, każda z osobnym profilem LED.",
+      "reason": "Półki 'podświetlone'."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy zasilacze LED mają być w tym samym obwodzie co światło łazienkowe?",
+    "Gdzie dokładnie ma być gniazdo przy lustrze (strona i wysokość)?"
+  ],
+  "out_of_scope": [
+    "Zakup profili LED i zasilaczy (klient/Dariusz wg ustaleń)."
+  ],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "polka_w_scianie",
+        "qty": 2,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 900.0
+      },
+      {
+        "id": "L02",
+        "code": "led_profil",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 700.0
+      },
+      {
+        "id": "L03",
+        "code": "punkt_el_nowy",
+        "qty": 1,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 190.0
+      },
+      {
+        "id": "L04",
+        "code": "osprzet_bialy_montaz",
+        "qty": 1,
+        "unit_rate": 20,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 20.0
+      },
+      {
+        "id": "L05",
+        "code": "led_profil",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      }
+    ],
+    "labour": 2160.0,
+    "discount": 0.0,
+    "trips": 2,
+    "logistics": 120,
+    "total_unrounded": 2280.0,
+    "total": 2300,
+    "price_band_pln": [
+      2070,
+      2645
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

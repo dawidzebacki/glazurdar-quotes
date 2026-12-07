@@ -1,0 +1,446 @@
+{
+  "case_id": "S20",
+  "title": "Email: mieszany zakres z pracami poza zakresem glazurnika (elektryka, okna)",
+  "tests": [
+    "out_of_scope: pelna instalacja elektryczna z rozdzielnica",
+    "out_of_scope: wymiana okien",
+    "warunkowa wycena zaprawek po elektryku",
+    "czesc zakresu wyceniana normalnie"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nkupiliśmy mieszkanie 56 m2 w kamienicy po remoncie generalnym budynku (ale mieszkanie w stanie surowym zamkniętym), szukamy jednej ekipy do wszystkiego. Lista:\n- cała nowa instalacja elektryczna w mieszkaniu z nową rozdzielnicą i podziałem na obwody,\n- wymiana 3 okien na nowe PCV,\n- łazienka 2,5 x 2,0: płytki 60x60 do sufitu, prysznic walk-in z odpływem liniowym, WC podwieszane,\n- gładź i malowanie ścian w salonie (4,5 x 4,0) i sypialni (3,5 x 3,0).\n\nCzy możecie wycenić całość i ogarnąć koordynację? Jeśli nie wszystko, proszę dać znać co robicie sami.\n\nPozdrawiamy\nEwelina i Tomasz Rutkowscy\n+48 500 000 110\nrutkowscy@example.com",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Ewelina Rutkowska <rutkowscy@example.com>"
+    ],
+    "signature": [
+      "Tomasz Rutkowski",
+      "Ewelina i Tomasz Rutkowscy"
+    ],
+    "phones": [
+      "+48 500 000 110"
+    ],
+    "emails": [
+      "rutkowscy@example.com"
+    ]
+  },
+  "location": {
+    "city": "Gdynia",
+    "district": "Śródmieście",
+    "distance_km": 24
+  },
+  "signals": {
+    "building_state": "old_tenement",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 5.0,
+      "dims": {
+        "width_m": 2.5,
+        "depth_m": 2.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Salon",
+      "wet": false,
+      "floor_area_m2": 18.0,
+      "dims": {
+        "width_m": 4.5,
+        "depth_m": 4.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia",
+      "wet": false,
+      "floor_area_m2": 10.5,
+      "dims": {
+        "width_m": 3.5,
+        "depth_m": 3.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 32.7,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L02",
+      "code": "plytki_podloga",
+      "qty": 5.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "60x60"
+    },
+    {
+      "id": "L03",
+      "code": "plytki_sciana",
+      "qty": 22.7,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "do sufitu"
+    },
+    {
+      "id": "L04",
+      "code": "hydroizolacja",
+      "qty": 10.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica"
+    },
+    {
+      "id": "L05",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L06",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L07",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L08",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L09",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stelaz"
+    },
+    {
+      "id": "L10",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L11",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stan dev., korekta"
+    },
+    {
+      "id": "L12",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L13",
+      "code": "malowanie_2x",
+      "qty": 5.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L14",
+      "code": "gruntowanie",
+      "qty": 77.8,
+      "unit": "m2",
+      "room": "Salon i sypialnia",
+      "assumed": true,
+      "derivation": "sciany"
+    },
+    {
+      "id": "L15",
+      "code": "gladz",
+      "qty": 77.8,
+      "unit": "m2",
+      "room": "Salon i sypialnia",
+      "assumed": false,
+      "derivation": "sciany: salon 44.3 + sypialnia 33.5"
+    },
+    {
+      "id": "L16",
+      "code": "malowanie_2x",
+      "qty": 77.8,
+      "unit": "m2",
+      "room": "Salon i sypialnia",
+      "assumed": false,
+      "derivation": "sciany"
+    },
+    {
+      "id": "L17",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "developer_like",
+      "text_for_client": "Brak prac rozbiórkowych (stan surowy zamknięty po remoncie budynku).",
+      "reason": "Klient: stan surowy zamknięty."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i strefy prysznica.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "scope_split",
+      "text_for_client": "Nowa instalacja elektryczna i wymiana okien nie wchodzą w zakres wyceny. Doprowadzenie ścian po elektryku (zaprawki) do ustalenia po instalacji.",
+      "reason": "Prace wymagające uprawnień/innej branży."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy instalacje elektryczne i okna wykonuje inna firma, i kiedy (kolejność względem gładzi)?",
+    "Które piętro i czy jest winda?"
+  ],
+  "out_of_scope": [
+    "Nowa instalacja elektryczna w całym mieszkaniu z rozdzielnicą (elektryk z uprawnieniami)",
+    "Wymiana 3 okien PCV (firma okienna)",
+    "Zaprawki po bruzdach elektryka: wycenić po zakończeniu instalacji (warunkowo)"
+  ],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 32.7,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 261.6
+      },
+      {
+        "id": "L02",
+        "code": "plytki_podloga",
+        "qty": 5.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 950.0
+      },
+      {
+        "id": "L03",
+        "code": "plytki_sciana",
+        "qty": 22.7,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3859.0
+      },
+      {
+        "id": "L04",
+        "code": "hydroizolacja",
+        "qty": 10.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L05",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L06",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L07",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L08",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L09",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L10",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L11",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L12",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L13",
+        "code": "malowanie_2x",
+        "qty": 5.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 125.0
+      },
+      {
+        "id": "L14",
+        "code": "gruntowanie",
+        "qty": 77.8,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 622.4
+      },
+      {
+        "id": "L15",
+        "code": "gladz",
+        "qty": 77.8,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4668.0
+      },
+      {
+        "id": "L16",
+        "code": "malowanie_2x",
+        "qty": 77.8,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1945.0
+      },
+      {
+        "id": "L17",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 17226.0,
+    "discount": 0.0,
+    "trips": 6,
+    "logistics": 360,
+    "total_unrounded": 17586.0,
+    "total": 17600,
+    "price_band_pln": [
+      15840,
+      20240
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

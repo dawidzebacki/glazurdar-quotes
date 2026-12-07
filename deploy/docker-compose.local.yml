@@ -1,0 +1,22 @@
+# Local rehearsal on your own machine. Layered over docker-compose.yml by deploy/local.sh:
+#   http://localhost:8080, no HTTPS, no backup container, model = Ollama on the host.
+# Nothing here is used on the server.
+services:
+  caddy:
+    ports: !override
+      - "127.0.0.1:${LOCAL_PORT:-8080}:80"
+    volumes: !override
+      - ./Caddyfile.local:/etc/caddy/Caddyfile:ro
+  web:
+    environment:
+      AUTH_URL: http://localhost:${LOCAL_PORT:-8080}
+  api:
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  jobs:
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+  backup:
+    profiles: ["backup"] # off by default; start with: local.sh backup

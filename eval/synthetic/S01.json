@@ -1,0 +1,397 @@
+{
+  "case_id": "S01",
+  "title": "Fixly: minimalna informacja, lazienka w PRL-owskim bloku",
+  "tests": [
+    "ekstrakcja przy niemal braku danych",
+    "interpretacja '5 m' jako 5 m2",
+    "zalozenia: stary blok -> skuwanie, wywoz, wyrownanie",
+    "brak rur -> bruzdy",
+    "strefa mokra -> hydroizolacja",
+    "sciany z obwodu x 2.7",
+    "wiele pytan otwartych"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Remont łazienki\nDzielnica: Gdańsk Zaspa\nDo zmiany: Łazienka\nPowierzchnia: ok. 5 m\nProjekt: Nie\nDodatkowe informacje: -\n\nłazienka ok. 5 m, do zrobienia. blok z wielkiej płyty. prosze o wycene\nTomek",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Tomek"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Zaspa",
+    "distance_km": 6
+  },
+  "signals": {
+    "building_state": "prl_block",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "unknown",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 5.06,
+      "dims": {
+        "width_m": 2.2,
+        "depth_m": 2.3,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      },
+      "note": "Klient podal tylko 'ok. 5 m'. Przyjeto 5 m2, ok. 2.2 x 2.3."
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "skuwanie_plytek",
+      "qty": 21.46,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga 5.06 + sciany do 2.0 m: 9.0*2.0-1.6 = 16.4"
+    },
+    {
+      "id": "L02",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "1 kpl"
+    },
+    {
+      "id": "L03",
+      "code": "custom_wyrownanie_scian",
+      "qty": 22.7,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany 22.7 m2 (stary blok)",
+      "price_pln": 70,
+      "note": "Wyrownanie scian pod plytki/malowanie. Brak w katalogu, cena orientacyjna 70 zl/m2."
+    },
+    {
+      "id": "L04",
+      "code": "gruntowanie",
+      "qty": 32.82,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany 22.7 + podloga 5.06 + sufit 5.06"
+    },
+    {
+      "id": "L05",
+      "code": "plytki_podloga",
+      "qty": 5.06,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2.2 x 2.3"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_sciana",
+      "qty": 22.7,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "cala lazienka w plytkach do sufitu: obwod 9.0 x 2.7 - drzwi 1.6"
+    },
+    {
+      "id": "L07",
+      "code": "hydroizolacja",
+      "qty": 11.06,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga 5.06 + sciany strefy mokrej ~6.0"
+    },
+    {
+      "id": "L08",
+      "code": "punkt_wodkan",
+      "qty": 3,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "brak info o rurach: bruzdy i ukrycie (WC, umywalka, wanna/prysznic)"
+    },
+    {
+      "id": "L09",
+      "code": "punkt_el_przerobka",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "swiatlo + gniazdo przy lustrze"
+    },
+    {
+      "id": "L10",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "zalozenie: klient chce kompletnej lazienki"
+    },
+    {
+      "id": "L11",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "3 szt (baterie/uchwyty)"
+    },
+    {
+      "id": "L13",
+      "code": "malowanie_2x",
+      "qty": 5.06,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "tylko sufit (sciany w plytkach)"
+    },
+    {
+      "id": "L14",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    },
+    {
+      "id": "L15",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "standard: WC podwieszane"
+    },
+    {
+      "id": "L16",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "zabudowa stelaza"
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "old_building",
+      "text_for_client": "Zakładamy skucie starych płytek (podłoga oraz ściany do ok. 2 m), wywóz gruzu i wyrównanie ścian.",
+      "reason": "Blok z wielkiej płyty (PRL)."
+    },
+    {
+      "rule": "pipes_unknown",
+      "text_for_client": "Zakładamy przeróbkę punktów wod-kan z bruzdowaniem i ukryciem rur.",
+      "reason": "Brak informacji o stanie rur."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i strefy mokrej.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "area_interpretation",
+      "text_for_client": "Przyjęto 5 m2 powierzchni podłogi.",
+      "reason": "Zapis 'ok. 5 m' bez jednostki."
+    },
+    {
+      "rule": "full_tiling_default",
+      "text_for_client": "Zakładamy płytki na wszystkich ścianach do sufitu. Jeśli część ścian ma być malowana, prosimy o informację.",
+      "reason": "Standard: cala lazienka w plytkach, chyba ze klient chce inaczej."
+    },
+    {
+      "rule": "wc_frame_default",
+      "text_for_client": "Zakładamy WC podwieszane na stelażu z zabudową.",
+      "reason": "Standard w nowych lazienkach."
+    }
+  ],
+  "expected_open_questions": [
+    "Na którym piętrze jest mieszkanie i czy jest winda?",
+    "Czy ma być prysznic (walk-in?), czy wanna zostaje?",
+    "Czy stare płytki są na całych ścianach i do jakiej wysokości?",
+    "Czy rury są wymieniane, czy już ukryte?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "skuwanie_plytek",
+        "qty": 21.46,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1609.5
+      },
+      {
+        "id": "L02",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 300.0
+      },
+      {
+        "id": "L03",
+        "code": "custom_wyrownanie_scian",
+        "qty": 22.7,
+        "unit_rate": 70,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1589.0
+      },
+      {
+        "id": "L04",
+        "code": "gruntowanie",
+        "qty": 32.82,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 262.56
+      },
+      {
+        "id": "L05",
+        "code": "plytki_podloga",
+        "qty": 5.06,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 961.4
+      },
+      {
+        "id": "L06",
+        "code": "plytki_sciana",
+        "qty": 22.7,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3859.0
+      },
+      {
+        "id": "L07",
+        "code": "hydroizolacja",
+        "qty": 11.06,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 497.7
+      },
+      {
+        "id": "L08",
+        "code": "punkt_wodkan",
+        "qty": 3,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1050.0
+      },
+      {
+        "id": "L09",
+        "code": "punkt_el_przerobka",
+        "qty": 2,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 240.0
+      },
+      {
+        "id": "L10",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L11",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L13",
+        "code": "malowanie_2x",
+        "qty": 5.06,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 126.5
+      },
+      {
+        "id": "L14",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      },
+      {
+        "id": "L15",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L16",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      }
+    ],
+    "labour": 13090.66,
+    "discount": 0.0,
+    "trips": 5,
+    "logistics": 300,
+    "total_unrounded": 13390.66,
+    "total": 13400,
+    "price_band_pln": [
+      12060,
+      15410
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "ok. 5 m w kontekscie lazienki = m2 podlogi; standard: cala lazienka w plytkach i WC podwieszane; pytanie o pietro/winde zostaje (wplywa na cene gruzu)"
+  ]
+}

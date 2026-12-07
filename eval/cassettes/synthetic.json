@@ -1,0 +1,1711 @@
+{
+ "0cec1c2791ccba9f9629c4f80da680972a9943a35d009678b6feb8791fe3a9d2": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "bialy_montaz_lazienka",
+    "context": null,
+    "note": "Proszę o wycenę"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "each",
+    "code": "bialy_montaz_lazienka",
+    "conditional": false,
+    "flags": [],
+    "note": "Łazienka ok. 5 m, do zrobienia. Blok z wielkiej płyty.",
+    "qty": null,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "2c0c86d53713c7df4ec1bbdf566626e6d28c7531f62a750ff3921307746c5e66": {
+  "open_questions": [
+   "Czy da radę?"
+  ],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "biały_montaz_lazienka",
+    "conditional": false,
+    "flags": [
+     "device:wc",
+     "device:sink",
+     "device:shower_or_tub"
+    ],
+    "note": "Łazienka 2 x 1,9 m: prysznic, WC podwieszane, płytki do sufitu (na podłodze drewnopodobne 20x120, ściany 30x60)",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "Płytki na ścianach (30x60)",
+    "qty": 3.8,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "Płytki na podłodze (20x120)",
+    "qty": 3.8,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "pas_nad_blatem",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki nad blatem kuchennym",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "kuchnia_meble",
+    "conditional": false,
+    "flags": [],
+    "note": "Montaż małej kuchni ok. 1,8 mb, woda pod zlew i 2 gniazda",
+    "qty": 1.8,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": [
+   "Płytki i meble są na miejscu"
+  ]
+ },
+ "46b7938534a25f87279ad8435a6910c8d79844d0c45a1547697115f92700c612": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "plytki_sciana",
+    "context": null,
+    "note": "Ile za m2 układania płytek na ścianie w kuchni?"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": "Układanie płytek na jednej ścianie w kuchni, powierzchnia ok. 3 m2 (2,4 x 1,25 m), płytki 20x20. Na ścianie są 2 gniazda i trzeba w płytkach zrobić na nie otwory. Reszta kuchni gotowa.",
+    "qty": 3.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "otwor_w_plytce",
+    "conditional": false,
+    "flags": [],
+    "note": "Otwory koronką w gresie na ścianie w kuchni.",
+    "qty": 2.0,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "488e7c381f49c20cd79c40805f634b3c1810f96cdd7c92d1d44960144f6df8dc": {
+  "open_questions": [
+   "Nie wiem w jakim stanie są rury, pewnie jeszcze stare"
+  ],
+  "rate_queries": [
+   {
+    "code": "skuwanie_plytek",
+    "context": null,
+    "note": "Cena za skucie płytek z wyniesieniem gruzu"
+   },
+   {
+    "code": "hydroizolacja",
+    "context": null,
+    "note": "Cena za hydroizolację"
+   },
+   {
+    "code": "gruntowanie",
+    "context": null,
+    "note": "Cena za gruntowanie"
+   },
+   {
+    "code": "malowanie_2x",
+    "context": null,
+    "note": "Cena za malowanie dwukrotne"
+   },
+   {
+    "code": "wywoz_gruzu",
+    "context": null,
+    "note": "Cena za wywóz gruzu"
+   },
+   {
+    "code": "zabezpieczenie_schodow",
+    "context": null,
+    "note": "Cena za zabezpieczenie schodów"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "walls_my2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gruntowanie",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "gruntowanie",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "wywoz_gruzu",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "wywoz_gruzu",
+    "conditional": false,
+    "flags": [
+     "no_lift_demolition"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "zabezpieczenie_schodow",
+    "conditional": false,
+    "flags": [
+     "access:upper_floor_no_lift"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "Łazienka"
+   }
+  ],
+  "signals": [],
+  "unmapped": [
+   "Wanna zostaje, nowe płytki do ok. 2 m",
+   "WC kompakt zostaje, pralka w łazience"
+  ]
+ },
+ "50ca9a77bc25abb7e8664abb2d30118bfc2572230a0c5987a77fd0d216ff3211": {
+  "open_questions": [],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [
+     "shower:walk_in"
+    ],
+    "note": "prysznic walk-in z odpływem liniowym i szkłem",
+    "qty": 2.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "odplyw_liniowy",
+    "conditional": false,
+    "flags": [],
+    "note": "odpływ liniowy do prysznica walk-in",
+    "qty": 2.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "drzwiczki_rewizyjne",
+    "conditional": false,
+    "flags": [],
+    "note": "przeniesienie odpływu i zasilania pralki",
+    "qty": 2.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "przeniesienie_pralki",
+    "conditional": false,
+    "flags": [],
+    "note": "przeniesienie odpływu i zasilania pralki",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "wc:floor_standing",
+    "conditional": false,
+    "flags": [],
+    "note": "WC podwieszane",
+    "qty": 2.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "30x90 ściany (dłuższy bok 90 cm)",
+    "qty": 10.8,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "60x60 podłoga",
+    "qty": 4.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": "sufity do pomalowania",
+    "qty": 10.8,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "balkon_komplet",
+    "conditional": false,
+    "flags": [],
+    "note": "płytki do sufitu",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "balkon_komplet",
+    "conditional": false,
+    "flags": [],
+    "note": "płytki do sufitu",
+    "qty": 1.0,
+    "room": null
+   }
+  ],
+  "signals": [
+   "building:developer_state"
+  ],
+  "unmapped": []
+ },
+ "552906dd189427c4e760155444e44a3a236b4aa5708607d8194c3812ce633ae9": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "bialy_montaz_lazienka",
+    "context": null,
+    "note": "Cena za biały montaż łazienki z podświetleniem LED, gniazdem przy lustrze i podświetleniem pod szafką umywalkową"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "polka_w_scianie",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": 2.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "osprzet_bialy_montaz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "led_profil",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": 1.0,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "7902d445cc3d6283e7acf8934b0d891cd69ef76c9c7f6b1b454ba38176d5620f": {
+  "_error": "recorded failure: qwen3:8b: ValidationError done_reason=length after 2 attempts"
+ },
+ "7a5313874df88929843d306c5772636846f62af7c4bc10f75d5fd203b7e48105": {
+  "_error": "recorded failure: qwen3:8b: ValidationError done_reason=length after 2 attempts"
+ },
+ "7f1921bbc50df1ae682864c0dd4f7c6ecaf924257f091df1dbd78d2fcf8bb3b7": {
+  "open_questions": [],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "bialy_montaz_lazienka",
+    "conditional": false,
+    "flags": [],
+    "note": "Montaż łazienki z WC, umywalką, baterią, szafką",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [],
+    "note": "Walk-in z szkłem",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "Płytki 120x120 na ścianach strefy prysznica (do sufitu)",
+    "qty": 6.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "Płytki 120x120 na podłodze",
+    "qty": 5.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "pas_nad_blatem",
+    "conditional": false,
+    "flags": [],
+    "note": "Dekoracyjny pas mozaiki 30 cm na ścianie za umywalką",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "odplyw_liniowy",
+    "conditional": false,
+    "flags": [],
+    "note": "Montaż odpływu liniowego",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": "Hydroizolacja strefy prysznica",
+    "qty": 6.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "spadki_prysznic",
+    "conditional": false,
+    "flags": [],
+    "note": "Wykonanie spadków strefy prysznica",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "bateria_podtynkowa",
+    "conditional": false,
+    "flags": [],
+    "note": "Osadzenie baterii podtynkowej",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "polka_w_scianie",
+    "conditional": false,
+    "flags": [],
+    "note": "Nisza z LED",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "silikonowanie",
+    "conditional": false,
+    "flags": [],
+    "note": "Silikonowanie narożników, odpływu, kabiny",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "gruntowanie",
+    "conditional": false,
+    "flags": [],
+    "note": "Gruntowanie ścian i podłogi strefy prysznica",
+    "qty": 6.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": "Gładź gipsowa na ściany i sufit",
+    "qty": 6.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": "Malowanie dwukrotne sufitu i ścian",
+    "qty": 6.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "zabezpieczenie_schodow",
+    "conditional": false,
+    "flags": [],
+    "note": "Zabezpieczenie schodów i ciągów",
+    "qty": 1.0,
+    "room": null
+   }
+  ],
+  "signals": [
+   "tiles:long_side_100"
+  ],
+  "unmapped": []
+ },
+ "835aaba54abb5e18595da74648a5cfbce8967cbccff7277aee3b7a825d104ede": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "gruntowanie",
+    "context": null,
+    "note": "Cena za m2 gruntowania ścian, sufitów, posadzek"
+   },
+   {
+    "code": "przeniesienie_pralki",
+    "context": null,
+    "note": "Cena za przeniesienie odpływu i zasilania pralki"
+   },
+   {
+    "code": "grzejnik_elektryczny",
+    "context": null,
+    "note": "Cena za przewieszenie grzejnika elektrycznego"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [],
+    "note": "Podłoga i ściany do ok. 2 m",
+    "qty": 7.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "zabezpieczenie_schodow",
+    "conditional": false,
+    "flags": [
+     "access:wooden_stairs"
+    ],
+    "note": "Drewniane schody, które dopiero co były cyklinowane",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki na podłodze",
+    "qty": 7.0,
+    "room": null
+   },
+   {
+    "basis": "walls_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki na ścianach do sufitu",
+    "qty": 7.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "montaz_wanny_wolnostojacej",
+    "conditional": false,
+    "flags": [],
+    "note": "Wolnostojąca wanna przy oknie",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [],
+    "note": "Walk-in prysznic",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "wc_podwieszane",
+    "conditional": false,
+    "flags": [],
+    "note": "WC podwieszane",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": "Hydroizolacja pod płytkami",
+    "qty": 7.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gruntowanie",
+    "conditional": false,
+    "flags": [],
+    "note": "Gruntowanie pod płytkami",
+    "qty": 7.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "silikonowanie",
+    "conditional": false,
+    "flags": [],
+    "note": "Silikonowanie narożników, odpływu, kabiny",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "przeniesienie_pralki",
+    "conditional": false,
+    "flags": [],
+    "note": "Przeniesienie odpływu i zasilania pralki",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "grzejnik_elektryczny",
+    "conditional": false,
+    "flags": [],
+    "note": "Przewieszenie grzejnika elektrycznego",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "punkty_swietlne",
+    "conditional": false,
+    "flags": [],
+    "note": "Trzy punkty świetlne w suficie",
+    "qty": 3.0,
+    "room": null
+   }
+  ],
+  "signals": [
+   "access:wooden_stairs",
+   "pipes:hidden"
+  ],
+  "unmapped": [
+   "Demontaż starych płytek",
+   "Wymiana rur",
+   "Montaż nowych rur",
+   "Wymiana sufitu",
+   "Wymiana podłogi",
+   "Wymiana ścian"
+  ]
+ },
+ "_model": "qwen3:8b",
+ "a36886f5a17ff7a0935276587e63515d06be7d81ddf80843d057456dcf6de563": {
+  "open_questions": [],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "balkon_komplet",
+    "conditional": false,
+    "flags": [],
+    "note": "Wymiary ok 2,4 x 2,5",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [],
+    "note": "prysznic (walk-in?)",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": "płytki jego, 60x60",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [],
+    "note": "płytki jego, 60x60",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "grzejnik_elektryczny",
+    "conditional": false,
+    "flags": [],
+    "note": "stary blok, 3p bez windy",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "przeniesienie_pralki",
+    "conditional": false,
+    "flags": [],
+    "note": "pralka w łazience zostaje",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "drzwiczki_rewizyjne",
+    "conditional": false,
+    "flags": [],
+    "note": "WC bez zmian",
+    "qty": null,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "signals",
+    "conditional": false,
+    "flags": [
+     "building:old",
+     "access:upper_floor_no_lift"
+    ],
+    "note": "Rury ? nie wie",
+    "qty": null,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "ad2fff59a5bdcf10ef3deeb555b91ace33be15d067b67a76aae6c0ec7a38fd43": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "bialy_montaz_lazienka",
+    "context": null,
+    "note": "ile za m2 malowania sufitów w reszcie mieszkania?"
+   },
+   {
+    "code": "kuchnia_meble",
+    "context": null,
+    "note": "ile za m2 malowania sufitów w reszcie mieszkania?"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "each",
+    "code": "bialy_montaz_lazienka",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "kuchnia_meble",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "kuchnia"
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "baafabec9a8df210f0ff5b97ee15387d2e68757f8fbdd65711236ad3b454c3c0": {
+  "open_questions": [],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "kuchnia_meble",
+    "conditional": false,
+    "flags": [],
+    "note": "Kuchnia z IKEA, już w paczkach",
+    "qty": 3.2,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "pas_nad_blatem",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki nad blatem kuchennym, rozmiar 7,5 x 15",
+    "qty": 7.5,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "osprzet_bialy_montaz",
+    "conditional": false,
+    "flags": [],
+    "note": "Przesunięcie 3 gniazd",
+    "qty": 3.0,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "c2350a35e502f0ee2f6d3881d1edd63c6b0ec391238be31ffb2303e33395b59d": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "malowanie_2x",
+    "context": null,
+    "note": "Cena za m2 malowania"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "wyrownanie_scian",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "wyrownanie_scian",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "sypialnia"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "sypialnia"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "sypialnia"
+   },
+   {
+    "basis": "floor_my2",
+    "code": "wyrownanie_scian",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "pokój"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "pokój"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "pokój"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "wyrownanie_scian",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "całego mieszkania"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "całego mieszkania"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gruntowanie",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "całego mieszkania"
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "c80ff40e89676adc66fa6cadd038376045e0012374671e5d088650d31f0421ed": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "bialy_montaz_lazienka",
+    "context": null,
+    "note": "Cena za montaż łazienki"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "bialy_montaz_lazienka",
+    "conditional": false,
+    "flags": [
+     "device:wc",
+     "device:sink",
+     "device:shower_or_tub"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "drzwiczki_rewizyjne",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "prysznic_z_brodzikiem",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "stelaz_wc",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienyka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "each",
+    "code": "wywoz_gruzu",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "łazienka"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "balkon_komplet",
+    "conditional": false,
+    "flags": [
+     "dims:area_without_unit"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   },
+   {
+    "basis": "each",
+    "code": "wywoz_gruzu",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "toaleta"
+   }
+  ],
+  "signals": [
+   "access:upper_floor_no_lift"
+  ],
+  "unmapped": [
+   "prysznic z brodzikiem (szklana kabina z brodzikiem, montaż do wyceny)"
+  ]
+ },
+ "caf0439ef0703bfeef3d1813aca3c9fe84d068af59c81031b7a2ce2539a4086c": {
+  "open_questions": [
+   "Termin do końca marca"
+  ],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "walls_m2",
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "cały dom"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "cały dom"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "winyl_klejony",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "winyl_klejony",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "sypialnia"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "winyl_kle nad blatem",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "kuchnia"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "listwy_mdf",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "gzymsy_malowanie",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "salon"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100",
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": " łazienk 1"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100",
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": " łazienk 2"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": " łazienk 2"
+   },
+   {
+    "basis": "ceiling_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": " łazienk 2"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "wc"
+   },
+   {
+    "basis": "walls_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "wc"
+   },
+   {
+    "basis": "ceiling_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:to_ceiling_unspecified"
+    ],
+    "note": null,
+    "qty": null,
+    "room": "wc"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "wiatrołap"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "pomieszczenie gospodarcze"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "kuchnia_meble",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "kuchnia"
+   },
+   {
+    "basis": "each",
+    "code": "drzwi_montaz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "cały dom"
+   },
+   {
+    "basis": "each",
+    "code": "lampa",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "cały dom"
+   },
+   {
+    "basis": "each",
+    "code": "osprzet_bialy_montaz",
+    "conditional": false,
+    "flags": [],
+    "note": null,
+    "qty": null,
+    "room": "cały dom"
+   }
+  ],
+  "signals": [],
+  "unmapped": [
+   "wymiary pomieszczeń w załączonym rzucie"
+  ]
+ },
+ "d0698ad1754fefaf5ccef0cdf78168958cfefc2b486465c77c46209fac02cf28": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "posadzka_szpachla",
+    "context": null,
+    "note": "Wycena robocizny"
+   },
+   {
+    "code": "jodelka_laminat",
+    "context": null,
+    "note": "Wycena robocizny"
+   },
+   {
+    "code": "listwy_mdf",
+    "context": null,
+    "note": "Wycena robocizny"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "posadzka_szpachla",
+    "conditional": false,
+    "flags": [],
+    "note": "Podłoga nierówna, kulka się turla, stary jastrych",
+    "qty": 40.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "jodelka_laminat",
+    "conditional": false,
+    "flags": [],
+    "note": "Panele laminowane w jodełkę z podkładem",
+    "qty": 40.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "listwy_mdf",
+    "conditional": false,
+    "flags": [],
+    "note": "Listwy przypodłogowe wysokie białe w salonie i pokojach",
+    "qty": 40.0,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "f0e02f167520c3975d2f88572c45b3471e8d8868263c8858b326d76b664f65b5": {
+  "open_questions": [],
+  "rate_queries": [
+   {
+    "code": "plytki_sciana",
+    "context": null,
+    "note": "cena za m2 układania płytek na balkonie"
+   }
+  ],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": "izolacja wodna przed układaniem płytek",
+    "qty": null,
+    "room": "balkon"
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": "gres mrozoodporny na całym balkonie",
+    "qty": null,
+    "room": "balkon"
+   },
+   {
+    "basis": "each",
+    "code": "lampa",
+    "conditional": false,
+    "flags": [],
+    "note": "lampę ścieniową, kabel wyprowadzony",
+    "qty": null,
+    "room": "balkon"
+   }
+  ],
+  "signals": [],
+  "unmapped": []
+ },
+ "f4ca75414084414f79f1195eac7c1501e50d2807cd26dfa0ca22bad2109e6c94": {
+  "open_questions": [],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": null,
+    "code": "montaz_kabiny",
+    "conditional": false,
+    "flags": [],
+    "note": "prysznic walk-in z odpływem liniowym i szklaną ścianką",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "odplyw_liniowy",
+    "conditional": false,
+    "flags": [],
+    "note": "odpływ liniowy",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "płytki 60x120 na dwóch ścianach (ta za prysznicem i ta z wnęką) na całą wysokość",
+    "qty": 4.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [
+     "tiles:long_side_100"
+    ],
+    "note": "płytki 60x120 na podłodze",
+    "qty": 4.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": "hydroizolacja pod płytkami",
+    "qty": 4.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "przygotowanie_scian",
+    "conditional": false,
+    "flags": [],
+    "note": "przygotowanie ścian do malowania",
+    "qty": 4.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": "malowanie reszty ścian (do pomalowania)",
+    "qty": 4.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "drzwiczki_rewizyjne",
+    "conditional": false,
+    "flags": [],
+    "note": "otwór rewizyjny na wymiar (WC podwieszane)",
+    "qty": 1.0,
+    "room": null
+   },
+   {
+    "basis": null,
+    "code": "stelaz_wc",
+    "conditional": false,
+    "flags": [],
+    "note": "montaż i podłączenie stelaża WC",
+    "qty": 1.0,
+    "room": null
+   }
+  ],
+  "signals": [
+   "building:developer_state"
+  ],
+  "unmapped": []
+ },
+ "f96134b0ec245a7e6c9b48a769c175fdc25cebdc326a698ca7cf72eb459f4ac0": {
+  "open_questions": [
+   "Mieszkanie 52 m2, blok z 1985 r., III piętro, windy nie ma, termin bez presji."
+  ],
+  "rate_queries": [],
+  "rooms": [],
+  "scope": [
+   {
+    "basis": "walls_m2",
+    "code": "skuwanie_plytek",
+    "conditional": false,
+    "flags": [],
+    "note": "Skucie płytek w łazience (podłoga + ściany)",
+    "qty": 18.2,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "plytki_podloga",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki podłoga łazienka",
+    "qty": 4.2,
+    "room": null
+   },
+   {
+    "basis": "walls_m2",
+    "code": "plytki_sciana",
+    "conditional": false,
+    "flags": [],
+    "note": "Płytki ściany łazienka",
+    "qty": 14.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "hydroizolacja",
+    "conditional": false,
+    "flags": [],
+    "note": "Hydroizolacja łazienka",
+    "qty": 4.2,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "winyl_klejony",
+    "conditional": false,
+    "flags": [],
+    "note": "Winyl klejony salon i sypialnia",
+    "qty": 46.0,
+    "room": null
+   },
+   {
+    "basis": "walls_m2",
+    "code": "gladz",
+    "conditional": false,
+    "flags": [],
+    "note": "Gładź ściany",
+    "qty": 95.0,
+    "room": null
+   },
+   {
+    "basis": "walls_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": "Malowanie ścian",
+    "qty": 95.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "malowanie_2x",
+    "conditional": false,
+    "flags": [],
+    "note": "Malowanie sufitów",
+    "qty": 18.0,
+    "room": null
+   },
+   {
+    "basis": "floor_m2",
+    "code": "listwy_pcv",
+    "conditional": false,
+    "flags": [],
+    "note": "Listwy przypodłogowe",
+    "qty": 38.0,
+    "room": null
+   },
+   {
+    "basis": "each",
+    "code": "drzwi_montaz",
+    "conditional": false,
+    "flags": [],
+    "note": "Montaż drzwi wewnętrznych",
+    "qty": 3.0,
+    "room": null
+   }
+  ],
+  "signals": [],
+  "unmapped": [
+   "Salon z aneksem to 32 m2, sypialnia 14 m2, łazienka 4,2 m2."
+  ]
+ }
+}

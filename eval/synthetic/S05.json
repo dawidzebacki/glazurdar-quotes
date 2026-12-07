@@ -1,0 +1,475 @@
+{
+  "case_id": "S05",
+  "title": "Email: dom, lazienka 7 m2 na pietrze, schody drewniane, wanna wolnostojaca",
+  "tests": [
+    "zabezpieczenie schodow",
+    "skuwanie w domu na pietrze (brak no_lift_demolition: pietro dom, nie blok)",
+    "wanna wolnostojaca -> pozycja custom",
+    "dom jednorodzinny starszy",
+    "plytki do sufitu"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nszukam wykonawcy do remontu łazienki w domu jednorodzinnym w Rumi (dom z lat 90.). Łazienka jest na piętrze, wchodzi się tam po drewnianych schodach, które dopiero co były cyklinowane, więc bardzo zależy mi na ich zabezpieczeniu. Łazienka ma ok. 2,8 x 2,5 m. Stare płytki trzeba skuć (podłoga i ściany do ok. 2 m). Chcemy wolnostojącą wannę przy oknie oraz osobny prysznic walk-in, WC podwieszane, płytki na podłodze i do sufitu na ścianach. Rury biegną chyba w podłodze, nie wiem w jakim są stanie. Trzy punkty świetlne w suficie. Materiały kupimy sami.\n\nProszę o wycenę. Mogę wysłać zdjęcia.\n\nPozdrawiam\nRobert Nowicki\n+48 500 000 102",
+    "attachments_described": [
+      "zdjęcia: drewniane schody (rozmiar ok. 14 stopni), stara łazienka z płytkami z lat 90.",
+      "szkic ręczny łazienki z wymiarami"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Robert Nowicki"
+    ],
+    "signature": [],
+    "phones": [
+      "+48 500 000 102"
+    ],
+    "emails": []
+  },
+  "location": {
+    "city": "Rumia",
+    "district": "Rumia",
+    "distance_km": 25
+  },
+  "signals": {
+    "building_state": "house",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "piętro w domu, schody drewniane, brak windy",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka (piętro)",
+      "wet": true,
+      "floor_area_m2": 7.0,
+      "dims": {
+        "width_m": 2.8,
+        "depth_m": 2.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "zabezpieczenie_schodow",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "drewniane schody i ciag do lazienki"
+    },
+    {
+      "id": "L02",
+      "code": "skuwanie_plytek",
+      "qty": 26.6,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "podloga 7.0 + sciany do 2.0 m 19.6"
+    },
+    {
+      "id": "L03",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "1 kpl, znoszenie po schodach"
+    },
+    {
+      "id": "L04",
+      "code": "gruntowanie",
+      "qty": 41.0,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L05",
+      "code": "plytki_podloga",
+      "qty": 7.0,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "2.8 x 2.5"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_sciana",
+      "qty": 27.0,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "plytki do sufitu: obwod 10.6 x 2.7 - drzwi"
+    },
+    {
+      "id": "L07",
+      "code": "hydroizolacja",
+      "qty": 15.0,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica i wanny ~8.0"
+    },
+    {
+      "id": "L08",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "prysznic walk-in"
+    },
+    {
+      "id": "L09",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L10",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "scianka walk-in"
+    },
+    {
+      "id": "L11",
+      "code": "custom_montaz_wanny_wolnostojacej",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "wanna wolnostojaca",
+      "price_pln": 600,
+      "note": "Montaz wanny wolnostojacej z podlaczeniem, brak w katalogu."
+    },
+    {
+      "id": "L12",
+      "code": "punkt_wodkan",
+      "qty": 4,
+      "unit": "pkt",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "WC, umywalka, wanna wolnostojaca (odplyw w podlodze), prysznic; rury w podlodze/scianach nieznane"
+    },
+    {
+      "id": "L13",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L14",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "zabudowa stelaza"
+    },
+    {
+      "id": "L15",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L16",
+      "code": "punkt_el_przerobka",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "swiatlo + gniazdo"
+    },
+    {
+      "id": "L17",
+      "code": "lampa",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": false,
+      "derivation": "klient: 'trzy punkty swiatla'"
+    },
+    {
+      "id": "L18",
+      "code": "otwor_w_plytce",
+      "qty": 4,
+      "unit": "szt",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "baterie, uchwyty"
+    },
+    {
+      "id": "L19",
+      "code": "malowanie_2x",
+      "qty": 7.0,
+      "unit": "m2",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L20",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka (piętro)",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "stairs",
+      "text_for_client": "Zabezpieczenie drewnianych schodów i ciągu komunikacyjnego na czas prac.",
+      "reason": "Piętro po drewnianych schodach."
+    },
+    {
+      "rule": "old_building",
+      "text_for_client": "Skucie starych płytek (podłoga i ściany do ok. 2 m) i wywóz gruzu po schodach.",
+      "reason": "Dom z lat 90., klient: stare płytki do skucia."
+    },
+    {
+      "rule": "pipes_unknown",
+      "text_for_client": "Przeróbka 4 punktów wod-kan z bruzdowaniem, w tym odpływ pod wolnostojącą wannę.",
+      "reason": "Stan rur nieznany."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i stref prysznica oraz wanny.",
+      "reason": "Strefa mokra zawsze."
+    }
+  ],
+  "expected_open_questions": [
+    "Gdzie dokładnie ma stanąć wanna i czy odpływ jest w podłodze (jastrych do przekucia)?",
+    "Czy strop drewniany czy betonowy (wpływa na wylewkę i spadki)?",
+    "Czy wywóz gruzu może odbywać się zewnętrznymi schodami/oknem?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "zabezpieczenie_schodow",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 300.0
+      },
+      {
+        "id": "L02",
+        "code": "skuwanie_plytek",
+        "qty": 26.6,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1995.0
+      },
+      {
+        "id": "L03",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 300.0
+      },
+      {
+        "id": "L04",
+        "code": "gruntowanie",
+        "qty": 41.0,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 328.0
+      },
+      {
+        "id": "L05",
+        "code": "plytki_podloga",
+        "qty": 7.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1330.0
+      },
+      {
+        "id": "L06",
+        "code": "plytki_sciana",
+        "qty": 27.0,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4590.0
+      },
+      {
+        "id": "L07",
+        "code": "hydroizolacja",
+        "qty": 15.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 675.0
+      },
+      {
+        "id": "L08",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L09",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L10",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L11",
+        "code": "custom_montaz_wanny_wolnostojacej",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L12",
+        "code": "punkt_wodkan",
+        "qty": 4,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1400.0
+      },
+      {
+        "id": "L13",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L14",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L15",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L16",
+        "code": "punkt_el_przerobka",
+        "qty": 2,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 240.0
+      },
+      {
+        "id": "L17",
+        "code": "lampa",
+        "qty": 3,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 360.0
+      },
+      {
+        "id": "L18",
+        "code": "otwor_w_plytce",
+        "qty": 4,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 260.0
+      },
+      {
+        "id": "L19",
+        "code": "malowanie_2x",
+        "qty": 7.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 175.0
+      },
+      {
+        "id": "L20",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 16353.0,
+    "discount": 0.0,
+    "trips": 6,
+    "logistics": 360,
+    "total_unrounded": 16713.0,
+    "total": 16700,
+    "price_band_pln": [
+      15030,
+      19205
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

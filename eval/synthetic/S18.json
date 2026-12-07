@@ -1,0 +1,407 @@
+{
+  "case_id": "S18",
+  "title": "Email: klient podaje liste prac z m2, jedna liczba niespojna",
+  "tests": [
+    "parsowanie tabeli klienta",
+    "wykrycie niespojnosci (sufity 18 m2 vs podlogi ~50 m2) -> pytanie otwarte",
+    "no_lift_demolition na III pietrze",
+    "uzupelnienie hydroizolacji strefy mokrej, ktorej klient nie wpisal"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nsama policzyłam metraże i proszę o wycenę robocizny według poniższej listy. Mieszkanie 52 m2, blok z 1985 r., III piętro, windy nie ma, termin bez presji.\n\nLp | Prace | Ilość | j.m.\n1 | Skucie płytek w łazience (podłoga + ściany) | 18,2 | m2\n2 | Płytki podłoga łazienka | 4,2 | m2\n3 | Płytki ściany łazienka | 14 | m2\n4 | Hydroizolacja łazienka | 4,2 | m2\n5 | Winyl klejony salon i sypialnia | 46 | m2\n6 | Gładź ściany | 95 | m2\n7 | Malowanie ścian | 95 | m2\n8 | Malowanie sufitów | 18 | m2\n9 | Listwy przypodłogowe | 38 | mb\n10 | Montaż drzwi wewnętrznych | 3 | szt\n\nSalon z aneksem to 32 m2, sypialnia 14 m2, łazienka 4,2 m2. Gdyby coś pominęłam to proszę dopisać.\n\nPozdrawiam\nAleksandra Kaczmarek\n+48 500 000 109\na.kaczmarek@example.com",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Aleksandra Kaczmarek <a.kaczmarek@example.com>"
+    ],
+    "signature": [],
+    "phones": [
+      "+48 500 000 109"
+    ],
+    "emails": [
+      "a.kaczmarek@example.com"
+    ]
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Zaspa",
+    "distance_km": 6
+  },
+  "signals": {
+    "building_state": "prl_block",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "bez presji",
+    "purpose": "own",
+    "floor_and_lift": "III piętro, brak windy",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Salon z aneksem",
+      "wet": false,
+      "floor_area_m2": 32.0,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia",
+      "wet": false,
+      "floor_area_m2": 14.0,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 4.2,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "skuwanie_plytek",
+      "qty": 18.2,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "z listy klienta: 4.2 + 14"
+    },
+    {
+      "id": "L02",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "gruz ze skucia"
+    },
+    {
+      "id": "L03",
+      "code": "gruntowanie",
+      "qty": 131.2,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": true,
+      "derivation": "sciany 95 + sufity 18 + lazienka 18.2"
+    },
+    {
+      "id": "L04",
+      "code": "plytki_podloga",
+      "qty": 4.2,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "z listy"
+    },
+    {
+      "id": "L05",
+      "code": "plytki_sciana",
+      "qty": 14.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "z listy"
+    },
+    {
+      "id": "L06",
+      "code": "hydroizolacja",
+      "qty": 4.2,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "z listy klienta (tylko podloga)"
+    },
+    {
+      "id": "L07",
+      "code": "hydroizolacja",
+      "qty": 4.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "strefa mokra: sciany prysznica/wanny (klient nie wpisal)"
+    },
+    {
+      "id": "L08",
+      "code": "posadzka_szpachla",
+      "qty": 46.0,
+      "unit": "m2",
+      "room": "Salon i sypialnia",
+      "assumed": true,
+      "derivation": "pod winyl"
+    },
+    {
+      "id": "L09",
+      "code": "winyl_klejony",
+      "qty": 46.0,
+      "unit": "m2",
+      "room": "Salon i sypialnia",
+      "assumed": false,
+      "derivation": "z listy: 46 m2"
+    },
+    {
+      "id": "L10",
+      "code": "gladz",
+      "qty": 95.0,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "z listy: 95 m2"
+    },
+    {
+      "id": "L11",
+      "code": "malowanie_2x",
+      "qty": 95.0,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "sciany z listy"
+    },
+    {
+      "id": "L12",
+      "code": "malowanie_2x",
+      "qty": 18.0,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "sufity z listy: 18 m2 - NIEZGODNE z podlogami 50 m2, pytanie otwarte",
+      "note": "Wartosc klienta uzyta do wyceny; ewentualnie ~46-50 m2 po potwierdzeniu."
+    },
+    {
+      "id": "L13",
+      "code": "listwy_mdf",
+      "qty": 38.0,
+      "unit": "mb",
+      "room": "Salon i sypialnia",
+      "assumed": false,
+      "derivation": "z listy"
+    },
+    {
+      "id": "L14",
+      "code": "drzwi_montaz",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "z listy"
+    },
+    {
+      "id": "L15",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [
+    {
+      "modifier": "no_lift_demolition",
+      "applies_to_line_ids": [
+        "L01",
+        "L02"
+      ],
+      "reason": "Prace rozbiorcze na pietrze >= 2 bez windy (no_lift_demolition x1.15)."
+    }
+  ],
+  "expected_assumptions": [
+    {
+      "rule": "client_list",
+      "text_for_client": "Wyceniamy zgodnie z Państwa listą i ilościami.",
+      "reason": "Klient podał własne ilości."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Dodano hydroizolację ścian strefy mokrej (lista zawiera tylko podłogę).",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "floor_prep",
+      "text_for_client": "Przed winylem przygotowanie posadzki (szlif, szpachla).",
+      "reason": "Winyl klejony wymaga równego podłoża."
+    },
+    {
+      "rule": "debris",
+      "text_for_client": "Wywóz gruzu po skuciu płytek.",
+      "reason": "Skucie w liście, wywóz brak."
+    }
+  ],
+  "expected_open_questions": [
+    "Malowanie sufitów 18 m2 nie zgadza się z powierzchnią podłóg ok. 50 m2. Czy sufity są malowane we wszystkich pomieszczeniach (ok. 50 m2), czy tylko w części?",
+    "Czy lista obejmuje biały montaż, WC/prysznic i przeróbki wod-kan/elektryczne?",
+    "Czy ściany łazienki powyżej płytek (do 2,7 m) są malowane?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "skuwanie_plytek",
+        "qty": 18.2,
+        "unit_rate": 75,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 1569.75
+      },
+      {
+        "id": "L02",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 345.0
+      },
+      {
+        "id": "L03",
+        "code": "gruntowanie",
+        "qty": 131.2,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1049.6
+      },
+      {
+        "id": "L04",
+        "code": "plytki_podloga",
+        "qty": 4.2,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 798.0
+      },
+      {
+        "id": "L05",
+        "code": "plytki_sciana",
+        "qty": 14.0,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2380.0
+      },
+      {
+        "id": "L06",
+        "code": "hydroizolacja",
+        "qty": 4.2,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 189.0
+      },
+      {
+        "id": "L07",
+        "code": "hydroizolacja",
+        "qty": 4.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 180.0
+      },
+      {
+        "id": "L08",
+        "code": "posadzka_szpachla",
+        "qty": 46.0,
+        "unit_rate": 33,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1518.0
+      },
+      {
+        "id": "L09",
+        "code": "winyl_klejony",
+        "qty": 46.0,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3450.0
+      },
+      {
+        "id": "L10",
+        "code": "gladz",
+        "qty": 95.0,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 5700.0
+      },
+      {
+        "id": "L11",
+        "code": "malowanie_2x",
+        "qty": 95.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2375.0
+      },
+      {
+        "id": "L12",
+        "code": "malowanie_2x",
+        "qty": 18.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L13",
+        "code": "listwy_mdf",
+        "qty": 38.0,
+        "unit_rate": 30,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1140.0
+      },
+      {
+        "id": "L14",
+        "code": "drzwi_montaz",
+        "qty": 3,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1350.0
+      },
+      {
+        "id": "L15",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 22694.35,
+    "discount": 1134.72,
+    "trips": 8,
+    "logistics": 480,
+    "total_unrounded": 22039.63,
+    "total": 22050,
+    "price_band_pln": [
+      19845,
+      25357
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

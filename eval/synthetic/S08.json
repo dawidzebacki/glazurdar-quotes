@@ -1,0 +1,147 @@
+{
+  "case_id": "S08",
+  "title": "Fixly: balkon 5 m2 z hydroizolacja + montaz lampy",
+  "tests": [
+    "pozycja zbiorcza balkon_komplet (m2)",
+    "drobny dodatek (lampa)",
+    "pytanie o stare plytki/spadki"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Układanie płytek\nDzielnica: Gdańsk Przymorze\nDo zmiany: Balkon\nPowierzchnia: 5 m2\nProjekt: Nie\nDodatkowe informacje: balkon odkryty\n\nBalkon 5 m2, odkryty, na 3 piętrze (jest winda). Chcę położyć gres mrozoodporny na całym balkonie, wcześniej oczywiście izolacja wodna, bo przecieka sąsiadowi. Przy okazji prosiłbym o zamontowanie lampy ściennej, kabel jest wyprowadzony. Płytki i lampę mam. Proszę o cenę.\nMarek",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Marek"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Przymorze",
+    "distance_km": 7
+  },
+  "signals": {
+    "building_state": "prl_block",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "3 piętro, winda",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Balkon",
+      "wet": false,
+      "floor_area_m2": 5.0,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      },
+      "note": "Wymiary nie podane."
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "balkon_komplet",
+      "qty": 5.0,
+      "unit": "m2",
+      "room": "Balkon",
+      "assumed": false,
+      "derivation": "balkon 5 m2: grunt, hydroizolacja, plytki, fuga"
+    },
+    {
+      "id": "L02",
+      "code": "lampa",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Balkon",
+      "assumed": false,
+      "derivation": "montaz lampy (przewod jest)"
+    },
+    {
+      "id": "L03",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Balkon",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "waterproof",
+      "text_for_client": "Balkon wykonywany w układzie: grunt, hydroizolacja, płytki, fuga, z zachowaniem spadku od ściany.",
+      "reason": "Klient wspomina przeciekanie."
+    },
+    {
+      "rule": "no_demolition",
+      "text_for_client": "Płytki układane na obecnym podłożu, bez skuwania.",
+      "reason": "Brak informacji o istniejącej okładzinie."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy na balkonie są stare płytki do zdjęcia?",
+    "Czy obróbka blacharska/kapinos jest w dobrym stanie?",
+    "Czy płytki są mrozoodporne i w jakim formacie?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "balkon_komplet",
+        "qty": 5.0,
+        "unit_rate": 330,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1650.0
+      },
+      {
+        "id": "L02",
+        "code": "lampa",
+        "qty": 1,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 120.0
+      },
+      {
+        "id": "L03",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 1970.0,
+    "discount": 0.0,
+    "trips": 2,
+    "logistics": 120,
+    "total_unrounded": 2090.0,
+    "total": 2100,
+    "price_band_pln": [
+      1890,
+      2415
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "case_id": "S06",
+  "title": "Fixly: gladz i malowanie, 3 pokoje 55 m2, bez plytek",
+  "tests": [
+    "zakres bez plytek",
+    "gladz tylko na scianach, sufity zaprawki + malowanie",
+    "sciany z wymiarow",
+    "brak hydroizolacji/strefy mokrej",
+    "brak pozycji custom_silikonowanie"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Malowanie\nDzielnica: Gdańsk Oliwa\nDo zmiany: Ściany i sufity\nPowierzchnia: 55 m2\nProjekt: Nie\nDodatkowe informacje: mieszkanie w domu 2008, puste\n\nWitam, potrzebuję odnowić 3 pokoje (salon 28 m2, sypialnia 15, pokój 12 m2). Ściany z dziurami po wiertarce i stara farba, trzeba je wyrównać gładzią i pomalować na biało. Sufity tylko poprawić i pomalować. Meble wyniesione. Wysokość 2,7 m. Proszę o wycenę, farbę kupuję sama.\nEwa",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Ewa"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Oliwa",
+    "distance_km": 8
+  },
+  "signals": {
+    "building_state": "house",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "parter lub I pietro domu",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Salon",
+      "wet": false,
+      "floor_area_m2": 28.0,
+      "dims": {
+        "width_m": 5.6,
+        "depth_m": 5.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia",
+      "wet": false,
+      "floor_area_m2": 15.0,
+      "dims": {
+        "width_m": 3.75,
+        "depth_m": 4.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Pokój",
+      "wet": false,
+      "floor_area_m2": 12.0,
+      "dims": {
+        "width_m": 3.0,
+        "depth_m": 4.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 185.4,
+      "unit": "m2",
+      "room": "Salon, sypialnia, pokój",
+      "assumed": false,
+      "derivation": "sciany 130.4 + sufity 55.0"
+    },
+    {
+      "id": "L02",
+      "code": "gladz",
+      "qty": 130.4,
+      "unit": "m2",
+      "room": "Salon, sypialnia, pokój",
+      "assumed": false,
+      "derivation": "sciany: {'Salon': 54.0, 'Sypialnia': 40.2, 'Pokój': 36.2}"
+    },
+    {
+      "id": "L03",
+      "code": "przygotowanie_scian",
+      "qty": 55.0,
+      "unit": "m2",
+      "room": "Salon, sypialnia, pokój",
+      "assumed": false,
+      "derivation": "sufity: szlif i zaprawki pod malowanie"
+    },
+    {
+      "id": "L04",
+      "code": "malowanie_2x",
+      "qty": 185.4,
+      "unit": "m2",
+      "room": "Salon, sypialnia, pokój",
+      "assumed": false,
+      "derivation": "sciany 130.4 + sufity 55.0"
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "walls_from_floor",
+      "text_for_client": "Powierzchnia ścian liczona z obwodu x 2,7 m minus drzwi (salon 2, pozostałe po 1).",
+      "reason": "Podano tylko powierzchnie podłóg."
+    },
+    {
+      "rule": "ceilings",
+      "text_for_client": "Sufity: zaprawki i malowanie dwukrotne, bez gładzi.",
+      "reason": "Klient: sufity tylko poprawić."
+    }
+  ],
+  "expected_open_questions": [
+    "Ile jest drzwi w każdym pomieszczeniu i czy są szafy wnękowe lub skosy?",
+    "Czy ściany są w stanie 'dziurki' czy są pęknięcia/odspojenia tynku?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 185.4,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1483.2
+      },
+      {
+        "id": "L02",
+        "code": "gladz",
+        "qty": 130.4,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 7824.0
+      },
+      {
+        "id": "L03",
+        "code": "przygotowanie_scian",
+        "qty": 55.0,
+        "unit_rate": 12,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 660.0
+      },
+      {
+        "id": "L04",
+        "code": "malowanie_2x",
+        "qty": 185.4,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4635.0
+      }
+    ],
+    "labour": 14602.2,
+    "discount": 0.0,
+    "trips": 5,
+    "logistics": 300,
+    "total_unrounded": 14902.2,
+    "total": 14900,
+    "price_band_pln": [
+      13410,
+      17135
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "S09",
+  "title": "Email: laminat w jodelke 40 m2, nierowna podloga, listwy",
+  "tests": [
+    "jodelka_laminat (stawka dedykowana)",
+    "wariant wylewka vs szpachla",
+    "listwy MDF",
+    "brak modyfikatora pattern_tiles (to nie plytki)"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nplanujemy położyć panele laminowane w jodełkę na ok. 40 m2 (salon ok. 26 m2 i pokój 14 m2) w mieszkaniu w bloku z lat 80. na Chełmie. Obecna podłoga to stary jastrych i jest nierówna, na oko miejscami do 5 mm, nawet kulka się turla :). Panele z podkładem, plus listwy przypodłogowe wysokie białe w obu pomieszczeniach. Stare wykładziny już zdjęte. Prosimy o wycenę robocizny, a jak się da to proszę zaproponować 2 warianty wyrównania, bo budżet nie jest nieograniczony.\n\nPozdrawiam,\nAgnieszka Wójcik",
+    "attachments_described": [
+      "zdjęcie podłogi z poziomicą pokazującą ok. 5 mm szczeliny"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Agnieszka Wójcik"
+    ],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Chełm",
+    "distance_km": 10
+  },
+  "signals": {
+    "building_state": "prl_block",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "budżet ograniczony",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Salon",
+      "wet": false,
+      "floor_area_m2": 26.0,
+      "dims": {
+        "width_m": 5.2,
+        "depth_m": 5.0,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      },
+      "note": "Klient: ok. 26 m2"
+    },
+    {
+      "name": "Pokój",
+      "wet": false,
+      "floor_area_m2": 14.0,
+      "dims": {
+        "width_m": 3.5,
+        "depth_m": 4.0,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      },
+      "note": "Klient: 14 m2"
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 40.0,
+      "unit": "m2",
+      "room": "Salon i pokój",
+      "assumed": true,
+      "derivation": "grunt pod wylewke"
+    },
+    {
+      "id": "L02",
+      "code": "wylewka",
+      "qty": 40.0,
+      "unit": "m2",
+      "room": "Salon i pokój",
+      "assumed": true,
+      "derivation": "wariant zalecany: wylewka samopoziomujaca (podloga nierowna)",
+      "note": "Wariant tanszy: posadzka_szpachla 40 m2 (lokalne wyrownanie), tylko jesli nierownosci < 3 mm."
+    },
+    {
+      "id": "L03",
+      "code": "jodelka_laminat",
+      "qty": 40.0,
+      "unit": "m2",
+      "room": "Salon i pokój",
+      "assumed": false,
+      "derivation": "40 m2, jodelka"
+    },
+    {
+      "id": "L04",
+      "code": "listwy_mdf",
+      "qty": 33.6,
+      "unit": "mb",
+      "room": "Salon i pokój",
+      "assumed": false,
+      "derivation": "salon 19.5 + pokoj 14.1 (obwod minus drzwi)"
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "uneven_floor",
+      "text_for_client": "Wyrównanie podłogi wylewką samopoziomującą (wariant zalecany). Tańszy wariant: szpachla na zero, jeśli nierówności są niewielkie.",
+      "reason": "Klient: podłoga nierówna do 5 mm."
+    },
+    {
+      "rule": "skirting",
+      "text_for_client": "Listwy liczone po obwodzie salonu i pokoju minus drzwi.",
+      "reason": "Brak długości listew."
+    }
+  ],
+  "expected_open_questions": [
+    "Ile jest drzwi i czy panele mają wchodzić pod framugi (podcięcie)?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 40.0,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 320.0
+      },
+      {
+        "id": "L02",
+        "code": "wylewka",
+        "qty": 40.0,
+        "unit_rate": 52,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2080.0
+      },
+      {
+        "id": "L03",
+        "code": "jodelka_laminat",
+        "qty": 40.0,
+        "unit_rate": 80,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3200.0
+      },
+      {
+        "id": "L04",
+        "code": "listwy_mdf",
+        "qty": 33.6,
+        "unit_rate": 30,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1008.0
+      }
+    ],
+    "labour": 6608.0,
+    "discount": 0.0,
+    "trips": 3,
+    "logistics": 180,
+    "total_unrounded": 6788.0,
+    "total": 6800,
+    "price_band_pln": [
+      6120,
+      7820
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "nie pytac o rzeczy wynikajace z kontekstu: blok z lat 80 = brak podlogowki"
+  ]
+}

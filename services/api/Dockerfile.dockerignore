@@ -1,0 +1,13 @@
+# Allowlist: everything is ignored except what the API image needs.
+*
+!services/core
+!services/api
+!rates.example.yaml
+!eval/synthetic
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/*.db
+services/api/data

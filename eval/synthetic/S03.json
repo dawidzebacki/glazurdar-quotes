@@ -1,0 +1,654 @@
+{
+  "case_id": "S03",
+  "title": "Email: mieszkanie 45 m2 w stanie deweloperskim, pelny zakres",
+  "tests": [
+    "wiele pomieszczen i przypisanie pozycji do pomieszczen",
+    "gladz + malowanie + winyl klejony + listwy + drzwi",
+    "lazienka walk-in",
+    "przygotowanie kuchni pod IKEA bez montazu mebli",
+    "rabat wolumenowy > 20000 zl",
+    "sciany liczone z wymiarow"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nkupiliśmy z mężem mieszkanie 45 m2 od dewelopera (stan deweloperski, parter) i szukamy ekipy do całego wykończenia. Zakres:\n\n1. Ściany w salonie, sypialni, korytarzu i garderobie: gładź, dwukrotne malowanie (kolor biały), sufity tylko malowanie.\n2. Podłogi we wszystkich pomieszczeniach poza łazienką: winyl klejony (dryback), wcześniej wyrównanie posadzki. Listwy przypodłogowe MDF malowane.\n3. Łazienka 2,5 x 1,8: płytki gres na podłodze i do sufitu na ścianach, prysznic walk-in z odpływem liniowym i szklaną ścianką, WC podwieszane, umywalka z szafką. Montaż białego wyposażenia.\n4. Kuchnia (aneks w salonie): przygotowanie pod zabudowę z IKEA, czyli przyłącza wody i odpływu pod zlew i zmywarkę, trzy punkty elektryczne (płyta, piekarnik, zmywarka) i płytki nad blatem. Same meble montuje ekipa z IKEA.\n5. Montaż 4 drzwi wewnętrznych (drzwi kupione), 6 lamp i ok. 16 gniazd/włączników.\n\nPłytki, farby, winyl i resztę materiałów kupujemy sami albo przez Państwa, to do ustalenia. Załączam rzut. Mieszkanie jest w Gdyni Wiczlinie, termin raczej styczeń/luty.\n\nPozdrawiam\nMagdalena Zielińska\ntel. +48 500 000 101\nm.zielinska@example.com",
+    "attachments_described": [
+      "rzut mieszkania z wymiarami pomieszczeń: salon z aneksem 6,0 x 3,5, sypialnia 3,7 x 3,0, korytarz 5,0 x 1,1, garderoba 1,5 x 2,0, łazienka 2,5 x 1,8"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Magdalena Zielińska <m.zielinska@example.com>"
+    ],
+    "signature": [],
+    "phones": [
+      "+48 500 000 101"
+    ],
+    "emails": [
+      "m.zielinska@example.com"
+    ]
+  },
+  "location": {
+    "city": "Gdynia",
+    "district": "Wiczlino",
+    "distance_km": 22
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "termin styczen/luty, bez presji",
+    "purpose": "own",
+    "floor_and_lift": "parter",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Salon z aneksem kuchennym",
+      "wet": false,
+      "floor_area_m2": 21.0,
+      "dims": {
+        "width_m": 6.0,
+        "depth_m": 3.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia",
+      "wet": false,
+      "floor_area_m2": 11.1,
+      "dims": {
+        "width_m": 3.7,
+        "depth_m": 3.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Korytarz",
+      "wet": false,
+      "floor_area_m2": 5.5,
+      "dims": {
+        "width_m": 5.0,
+        "depth_m": 1.1,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Garderoba",
+      "wet": false,
+      "floor_area_m2": 3.0,
+      "dims": {
+        "width_m": 1.5,
+        "depth_m": 2.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 4.5,
+      "dims": {
+        "width_m": 2.5,
+        "depth_m": 1.8,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 204.1,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "sciany suche 132.9 + sufity suche 40.6 + lazienka 21.6+4.5+4.5"
+    },
+    {
+      "id": "L02",
+      "code": "gladz",
+      "qty": 132.9,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "sciany pokoi (bez lazienki): {'Salon z aneksem': 49.7, 'Sypialnia': 34.6, 'Korytarz': 31.3, 'Garderoba': 17.3}"
+    },
+    {
+      "id": "L03",
+      "code": "malowanie_2x",
+      "qty": 178.0,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "sciany + sufity pokoi + sufit lazienki"
+    },
+    {
+      "id": "L04",
+      "code": "wylewka",
+      "qty": 40.6,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": true,
+      "derivation": "winyl klejony wymaga niemal idealnej posadzki: wariant zalecany wylewka samopoziomujaca"
+    },
+    {
+      "id": "L05",
+      "code": "winyl_klejony",
+      "qty": 40.6,
+      "unit": "m2",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "salon+sypialnia+korytarz+garderoba"
+    },
+    {
+      "id": "L06",
+      "code": "listwy_mdf",
+      "qty": 47.1,
+      "unit": "mb",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "obwody minus drzwi: 18.1+12.5+10.4+6.1"
+    },
+    {
+      "id": "L07",
+      "code": "drzwi_montaz",
+      "qty": 4,
+      "unit": "szt",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "lazienka, sypialnia, garderoba, salon"
+    },
+    {
+      "id": "L08",
+      "code": "lampa",
+      "qty": 6,
+      "unit": "szt",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "6 punktow swietlnych (klient podal)"
+    },
+    {
+      "id": "L09",
+      "code": "osprzet_bialy_montaz",
+      "qty": 16,
+      "unit": "szt",
+      "room": "Całe mieszkanie",
+      "assumed": false,
+      "derivation": "gniazda i laczniki z ramka (klient: 'ok. 16')"
+    },
+    {
+      "id": "L10",
+      "code": "plytki_podloga",
+      "qty": 4.5,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2.5 x 1.8"
+    },
+    {
+      "id": "L11",
+      "code": "plytki_sciana",
+      "qty": 21.6,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "plytki do sufitu: 21.6"
+    },
+    {
+      "id": "L12",
+      "code": "hydroizolacja",
+      "qty": 9.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica ~5.4"
+    },
+    {
+      "id": "L13",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L14",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L15",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "scianka walk-in"
+    },
+    {
+      "id": "L16",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L17",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "zabudowa stelaza"
+    },
+    {
+      "id": "L18",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L19",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stan dev., korekta pod prysznic"
+    },
+    {
+      "id": "L20",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L21",
+      "code": "pas_nad_blatem",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Aneks kuchenny",
+      "assumed": false,
+      "derivation": "plytki nad blatem pod IKEA"
+    },
+    {
+      "id": "L22",
+      "code": "punkt_wodkan",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Aneks kuchenny",
+      "assumed": false,
+      "derivation": "zlew + zmywarka"
+    },
+    {
+      "id": "L23",
+      "code": "punkt_el_nowy",
+      "qty": 3,
+      "unit": "pkt",
+      "room": "Aneks kuchenny",
+      "assumed": false,
+      "derivation": "plyta, piekarnik, zmywarka (klient: 'przygotować przyłącza')"
+    },
+    {
+      "id": "L24",
+      "code": "custom_silikonowanie",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka + aneks",
+      "assumed": true,
+      "derivation": "Silikonowanie: lazienka + pas nad blatem",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "developer_state",
+      "text_for_client": "Brak prac rozbiórkowych. Ściany i sufity gruntowane i szpachlowane od stanu deweloperskiego.",
+      "reason": "Stan deweloperski."
+    },
+    {
+      "rule": "ceilings",
+      "text_for_client": "Sufity tylko gruntowane i malowane, bez gładzi.",
+      "reason": "Klient: 'sufity tylko malowanie'."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i strefy prysznica.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "kitchen_scope",
+      "text_for_client": "Kuchnia: tylko przyłącza i płytki nad blatem. Montaż mebli IKEA poza wyceną.",
+      "reason": "Klient: meble montuje IKEA."
+    },
+    {
+      "rule": "skirting",
+      "text_for_client": "Listwy liczone po obwodzie pomieszczeń z podłogą winylową minus drzwi.",
+      "reason": "Brak podanej długości listew."
+    },
+    {
+      "rule": "wardrobe_floor",
+      "text_for_client": "Zakładamy winyl także w garderobie.",
+      "reason": "Prawie zawsze tak."
+    },
+    {
+      "rule": "vinyl_substrate",
+      "text_for_client": "Pod winyl klejony zakładamy wylewkę samopoziomującą. Tańsza opcja: szlif i szpachlowanie, do potwierdzenia na miejscu.",
+      "reason": "Winyl wymaga niemal idealnej posadzki."
+    }
+  ],
+  "expected_open_questions": [],
+  "out_of_scope": [
+    "Montaż mebli kuchennych IKEA (wykonuje IKEA)."
+  ],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 204.1,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1632.8
+      },
+      {
+        "id": "L02",
+        "code": "gladz",
+        "qty": 132.9,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 7974.0
+      },
+      {
+        "id": "L03",
+        "code": "malowanie_2x",
+        "qty": 178.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4450.0
+      },
+      {
+        "id": "L04",
+        "code": "wylewka",
+        "qty": 40.6,
+        "unit_rate": 52,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2111.2
+      },
+      {
+        "id": "L05",
+        "code": "winyl_klejony",
+        "qty": 40.6,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3045.0
+      },
+      {
+        "id": "L06",
+        "code": "listwy_mdf",
+        "qty": 47.1,
+        "unit_rate": 30,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1413.0
+      },
+      {
+        "id": "L07",
+        "code": "drzwi_montaz",
+        "qty": 4,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1800.0
+      },
+      {
+        "id": "L08",
+        "code": "lampa",
+        "qty": 6,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 720.0
+      },
+      {
+        "id": "L09",
+        "code": "osprzet_bialy_montaz",
+        "qty": 16,
+        "unit_rate": 20,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 320.0
+      },
+      {
+        "id": "L10",
+        "code": "plytki_podloga",
+        "qty": 4.5,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 855.0
+      },
+      {
+        "id": "L11",
+        "code": "plytki_sciana",
+        "qty": 21.6,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3672.0
+      },
+      {
+        "id": "L12",
+        "code": "hydroizolacja",
+        "qty": 9.9,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 445.5
+      },
+      {
+        "id": "L13",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L14",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L15",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L16",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L17",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L18",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L19",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L20",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L21",
+        "code": "pas_nad_blatem",
+        "qty": 1,
+        "unit_rate": 650,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 650.0
+      },
+      {
+        "id": "L22",
+        "code": "punkt_wodkan",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 700.0
+      },
+      {
+        "id": "L23",
+        "code": "punkt_el_nowy",
+        "qty": 3,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 570.0
+      },
+      {
+        "id": "L24",
+        "code": "custom_silikonowanie",
+        "qty": 2,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      }
+    ],
+    "labour": 34903.5,
+    "discount": 1745.18,
+    "trips": 12,
+    "logistics": 720,
+    "total_unrounded": 33878.32,
+    "total": 33900,
+    "price_band_pln": [
+      30510,
+      38985
+    ],
+    "optional_lines": [
+      {
+        "code": "kuchnia_meble",
+        "qty": 3,
+        "unit_rate": 900,
+        "value": 2700.0,
+        "in_total": false
+      }
+    ],
+    "variants": [
+      {
+        "line_id": "L04",
+        "recommended": "wylewka",
+        "cheaper": "posadzka_szpachla",
+        "recommended_value": 2111.2,
+        "cheaper_value": 1339.8,
+        "saving": 771.4,
+        "in_total": "recommended"
+      }
+    ],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "expected_variants": [
+    {
+      "line_id": "L04",
+      "recommended": "wylewka",
+      "cheaper": "posadzka_szpachla",
+      "note": "tansza opcja: szlif + szpachla, ryzyko odwzorowania nierownosci"
+    }
+  ],
+  "expected_optional_lines": [
+    {
+      "code": "kuchnia_meble",
+      "qty": 3,
+      "unit": "mb",
+      "assumed": true,
+      "note": "Opcja: montaz kuchni IKEA przez nas, w cenie nizszej niz usluga IKEA. Cene porownac z cennikiem montazu IKEA (research). Nie wliczac do sumy."
+    }
+  ],
+  "review_notes": [
+    "montaz kuchni jako opcja tansza niz IKEA; garderoba z winylem; posadzka pod winyl zawsze szlif albo wylewka"
+  ]
+}

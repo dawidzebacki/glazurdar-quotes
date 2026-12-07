@@ -1,0 +1,18 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.next/
+.env
+.env.local
+deploy/.env
+deploy/.env.local
+# Real rates and real cases are never committed
+rates.private.yaml
+deploy/rates.private.yaml
+data/private/
+eval/private/

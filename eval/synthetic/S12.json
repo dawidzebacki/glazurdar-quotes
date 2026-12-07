@@ -1,0 +1,616 @@
+{
+  "case_id": "S12",
+  "title": "Fixly: inwestor pod wynajem, 'jak najtaniej', lazienka + osobne WC",
+  "tests": [
+    "dwa pomieszczenia mokre (przypisanie pozycji do pomieszczen)",
+    "profil standard mimo 'najtaniej' (nigdy ponizej standardu)",
+    "pozycja custom (brodzik)",
+    "tanszy wariant malowania (zaprawki zamiast gladzi) w zalozeniach"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Remont łazienki\nDzielnica: Gdańsk Przymorze\nDo zmiany: Łazienka i toaleta\nPowierzchnia: 3,5 m2 + 1,2 m2\nProjekt: Nie\nDodatkowe informacje: mieszkanie na wynajem\n\nPotrzebuję zrobić łazienkę 3,5 m2 i osobne WC 1,2 m2 w mieszkaniu pod wynajem. Najtaniej jak się da, bez fajerwerków, płytki 30x60 (najprostsze z Castoramy, kupuję sam). Stare płytki do skucia. WC podwieszane, prysznic z brodzikiem (szklana kabina z brodzikiem, montaż do wyceny). IV piętro, winda jest. Mam kilka ofert, zdecyduje cena. Chcę to zamknąć w dwa tygodnie.\nGrzegorz D.",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Grzegorz D."
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Przymorze",
+    "distance_km": 6
+  },
+  "signals": {
+    "building_state": "unknown",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "chce zamknac w dwa tygodnie",
+    "purpose": "rental",
+    "floor_and_lift": "IV piętro, winda",
+    "client_budget_signal": "'najtaniej jak się da', porównuje oferty",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 3.5,
+      "dims": {
+        "width_m": 2.0,
+        "depth_m": 1.75,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "WC",
+      "wet": true,
+      "floor_area_m2": 1.2,
+      "dims": {
+        "width_m": 1.2,
+        "depth_m": 1.0,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "skuwanie_plytek",
+      "qty": 16.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + sciany do 2.0 m"
+    },
+    {
+      "id": "L02",
+      "code": "skuwanie_plytek",
+      "qty": 8.4,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "podloga + sciany do 2.0 m"
+    },
+    {
+      "id": "L03",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka + WC",
+      "assumed": true,
+      "derivation": "1 kpl"
+    },
+    {
+      "id": "L04",
+      "code": "gruntowanie",
+      "qty": 25.6,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L05",
+      "code": "gruntowanie",
+      "qty": 12.7,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_podloga",
+      "qty": 3.5,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "30x60"
+    },
+    {
+      "id": "L07",
+      "code": "plytki_podloga",
+      "qty": 1.2,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": false,
+      "derivation": "30x60"
+    },
+    {
+      "id": "L08",
+      "code": "plytki_sciana",
+      "qty": 7.16,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "2 sciany strefy prysznica (1.75+0.9) x 2.7"
+    },
+    {
+      "id": "L09",
+      "code": "plytki_sciana",
+      "qty": 1.5,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "sciana za stelazem WC"
+    },
+    {
+      "id": "L10",
+      "code": "hydroizolacja",
+      "qty": 8.8,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + sciany strefy prysznica 2.65 x 2.0"
+    },
+    {
+      "id": "L11",
+      "code": "hydroizolacja",
+      "qty": 1.2,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "podloga WC (strefa mokra)"
+    },
+    {
+      "id": "L12",
+      "code": "custom_montaz_brodzika",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "montaz brodzika + kabina klienta",
+      "price_pln": 350,
+      "note": "Brodzik nie ma pozycji w katalogu; cena orientacyjna 350 zl."
+    },
+    {
+      "id": "L13",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "kabina z brodzikiem (klient kupuje)"
+    },
+    {
+      "id": "L14",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L15",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "zabudowa stelaza"
+    },
+    {
+      "id": "L16",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "umywalka + baterie"
+    },
+    {
+      "id": "L17",
+      "code": "punkt_wodkan",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "umywalka + prysznic, rury nieznane"
+    },
+    {
+      "id": "L18",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "stelaz WC, rury nieznane"
+    },
+    {
+      "id": "L19",
+      "code": "punkt_el_przerobka",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "swiatlo"
+    },
+    {
+      "id": "L20",
+      "code": "lampa",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "plafon"
+    },
+    {
+      "id": "L21",
+      "code": "lampa",
+      "qty": 1,
+      "unit": "szt",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "plafon"
+    },
+    {
+      "id": "L22",
+      "code": "przygotowanie_scian",
+      "qty": 14.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "reszta scian + sufit: tylko zaprawki i malowanie (tanio)"
+    },
+    {
+      "id": "L23",
+      "code": "malowanie_2x",
+      "qty": 14.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "reszta scian + sufit"
+    },
+    {
+      "id": "L24",
+      "code": "przygotowanie_scian",
+      "qty": 10.0,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "reszta scian + sufit"
+    },
+    {
+      "id": "L25",
+      "code": "malowanie_2x",
+      "qty": 10.0,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "reszta scian + sufit"
+    },
+    {
+      "id": "L26",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L27",
+      "code": "custom_silikonowanie",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka + WC",
+      "assumed": true,
+      "derivation": "Silikonowanie: lazienka i WC osobno",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "old_tiles",
+      "text_for_client": "Skucie starych płytek w łazience i WC (podłoga i ściany do ok. 2 m), wywóz gruzu.",
+      "reason": "Klient: stare płytki do skucia."
+    },
+    {
+      "rule": "pipes_unknown",
+      "text_for_client": "Przeróbka punktów wod-kan z bruzdowaniem.",
+      "reason": "Brak informacji o rurach."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi łazienki i WC oraz ścian strefy prysznica.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "cheap_paint",
+      "text_for_client": "Ściany bez płytek: zaprawki i malowanie, bez gładzi.",
+      "reason": "Priorytet ceny, wynajem."
+    },
+    {
+      "rule": "walls_from_floor",
+      "text_for_client": "Ściany liczone z obwodu x 2,7 m; płytki tylko w strefie prysznica i za stelażem WC.",
+      "reason": "Podano tylko powierzchnie podłóg."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy rury są wymieniane przy okazji?",
+    "Czy ściany mają być płytkowane do sufitu, czy tylko strefa prysznica?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "skuwanie_plytek",
+        "qty": 16.9,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1267.5
+      },
+      {
+        "id": "L02",
+        "code": "skuwanie_plytek",
+        "qty": 8.4,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 630.0
+      },
+      {
+        "id": "L03",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 300.0
+      },
+      {
+        "id": "L04",
+        "code": "gruntowanie",
+        "qty": 25.6,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 204.8
+      },
+      {
+        "id": "L05",
+        "code": "gruntowanie",
+        "qty": 12.7,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 101.6
+      },
+      {
+        "id": "L06",
+        "code": "plytki_podloga",
+        "qty": 3.5,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 665.0
+      },
+      {
+        "id": "L07",
+        "code": "plytki_podloga",
+        "qty": 1.2,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 228.0
+      },
+      {
+        "id": "L08",
+        "code": "plytki_sciana",
+        "qty": 7.16,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1217.2
+      },
+      {
+        "id": "L09",
+        "code": "plytki_sciana",
+        "qty": 1.5,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 255.0
+      },
+      {
+        "id": "L10",
+        "code": "hydroizolacja",
+        "qty": 8.8,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 396.0
+      },
+      {
+        "id": "L11",
+        "code": "hydroizolacja",
+        "qty": 1.2,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 54.0
+      },
+      {
+        "id": "L12",
+        "code": "custom_montaz_brodzika",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L13",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L14",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L15",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L16",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L17",
+        "code": "punkt_wodkan",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 700.0
+      },
+      {
+        "id": "L18",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L19",
+        "code": "punkt_el_przerobka",
+        "qty": 1,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 120.0
+      },
+      {
+        "id": "L20",
+        "code": "lampa",
+        "qty": 1,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 120.0
+      },
+      {
+        "id": "L21",
+        "code": "lampa",
+        "qty": 1,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 120.0
+      },
+      {
+        "id": "L22",
+        "code": "przygotowanie_scian",
+        "qty": 14.9,
+        "unit_rate": 12,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 178.8
+      },
+      {
+        "id": "L23",
+        "code": "malowanie_2x",
+        "qty": 14.9,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 372.5
+      },
+      {
+        "id": "L24",
+        "code": "przygotowanie_scian",
+        "qty": 10.0,
+        "unit_rate": 12,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 120.0
+      },
+      {
+        "id": "L25",
+        "code": "malowanie_2x",
+        "qty": 10.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 250.0
+      },
+      {
+        "id": "L26",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L27",
+        "code": "custom_silikonowanie",
+        "qty": 2,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      }
+    ],
+    "labour": 11345.4,
+    "discount": 0.0,
+    "trips": 4,
+    "logistics": 240,
+    "total_unrounded": 11585.4,
+    "total": 11600,
+    "price_band_pln": [
+      10440,
+      13340
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "wymiary sa w zapytaniu (3.5 m2 + 1.2 m2), pytanie zbedne"
+  ]
+}

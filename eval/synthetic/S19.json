@@ -1,0 +1,449 @@
+{
+  "case_id": "S19",
+  "title": "Fixly: apartament pod wynajem we Wladyslawowie, pilny termin przed sezonem, daleko",
+  "tests": [
+    "pilny termin (urgency) przy wynajmie - profil standard, bez wyraznych sygnalow premium",
+    "large_format z samego dlugiego boku plytki 20x120",
+    "odleglosc ~75 km (flaga)",
+    "lazienka + aneks kuchenny"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Remont łazienki\nDzielnica: Władysławowo\nDo zmiany: Łazienka, aneks kuchenny\nPowierzchnia: 3,8 m2 + aneks 4 m2\nProjekt: Nie\nDodatkowe informacje: apartament wakacyjny pod wynajem\n\nDzień dobry. Mam apartament w Władysławowie (nowy blok, stan deweloperski) pod wynajem wakacyjny. Muszę mieć wszystko gotowe najpóźniej do 25 maja, bo od czerwca są rezerwacje. Łazienka 2 x 1,9 m: prysznic, WC podwieszane, płytki do sufitu (na podłodze drewnopodobne 20x120, ściany 30x60). Aneks kuchenny: płytki nad blatem i montaż małej kuchni ok. 1,8 mb, woda pod zlew i 2 gniazda. Płytki i meble są na miejscu. Czy da radę? Ekipa musiałaby dojechać, to ok. 75 km od Gdańska.\nPozdrawiam, Łukasz",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Łukasz"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Władysławowo",
+    "district": "Władysławowo",
+    "distance_km": 75
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "twardy termin 25 maja (sezon)",
+    "purpose": "rental",
+    "floor_and_lift": "nie podano",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 3.8,
+      "dims": {
+        "width_m": 2.0,
+        "depth_m": 1.9,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Aneks kuchenny",
+      "wet": false,
+      "floor_area_m2": 4.0,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 27.1,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L02",
+      "code": "plytki_podloga",
+      "qty": 3.8,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "drewnopodobny 20x120"
+    },
+    {
+      "id": "L03",
+      "code": "plytki_sciana",
+      "qty": 19.5,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "30x60 do sufitu"
+    },
+    {
+      "id": "L04",
+      "code": "hydroizolacja",
+      "qty": 8.8,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica"
+    },
+    {
+      "id": "L05",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L06",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L07",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L08",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L09",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stelaz"
+    },
+    {
+      "id": "L10",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L11",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stan dev., korekta"
+    },
+    {
+      "id": "L12",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L13",
+      "code": "malowanie_2x",
+      "qty": 3.8,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L14",
+      "code": "pas_nad_blatem",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Aneks kuchenny",
+      "assumed": false,
+      "derivation": "plytki nad blatem"
+    },
+    {
+      "id": "L15",
+      "code": "kuchnia_meble",
+      "qty": 1.8,
+      "unit": "mb",
+      "room": "Aneks kuchenny",
+      "assumed": false,
+      "derivation": "zabudowa 1.8 mb (aneks)"
+    },
+    {
+      "id": "L16",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Aneks kuchenny",
+      "assumed": true,
+      "derivation": "zlew"
+    },
+    {
+      "id": "L17",
+      "code": "punkt_el_przerobka",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Aneks kuchenny",
+      "assumed": true,
+      "derivation": "gniazda nad blatem"
+    },
+    {
+      "id": "L18",
+      "code": "custom_silikonowanie",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka + aneks",
+      "assumed": true,
+      "derivation": "Silikonowanie: lazienka + pas nad blatem",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [
+    {
+      "modifier": "large_format",
+      "applies_to_line_ids": [
+        "L02"
+      ],
+      "reason": "Dluzszy bok plytki >= 100 cm (large_format x1.25)."
+    }
+  ],
+  "expected_assumptions": [
+    {
+      "rule": "developer_state",
+      "text_for_client": "Bez prac rozbiórkowych.",
+      "reason": "Nowy blok, stan deweloperski."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i strefy prysznica.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "large_format",
+      "text_for_client": "Płytki 20x120 na podłodze: dopłata za długi bok >= 100 cm.",
+      "reason": "Długi bok 120 cm."
+    }
+  ],
+  "expected_open_questions": [
+    "Od kiedy jest dostęp do lokalu i czy klucze są dostępne?",
+    "Czy płytki są na miejscu na pewno przed rozpoczęciem?",
+    "Czy wymagany jest nocleg ekipy (poza wyceną)?"
+  ],
+  "out_of_scope": [
+    "Dojazd ~75 km (brak modyfikatora odległości w katalogu - decyzja Dariusza)."
+  ],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 27.1,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 216.8
+      },
+      {
+        "id": "L02",
+        "code": "plytki_podloga",
+        "qty": 3.8,
+        "unit_rate": 190,
+        "modifier_factor": 1.25,
+        "profile_multiplier": 1.0,
+        "value": 902.5
+      },
+      {
+        "id": "L03",
+        "code": "plytki_sciana",
+        "qty": 19.5,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3315.0
+      },
+      {
+        "id": "L04",
+        "code": "hydroizolacja",
+        "qty": 8.8,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 396.0
+      },
+      {
+        "id": "L05",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L06",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L07",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L08",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L09",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L10",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L11",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L12",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L13",
+        "code": "malowanie_2x",
+        "qty": 3.8,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 95.0
+      },
+      {
+        "id": "L14",
+        "code": "pas_nad_blatem",
+        "qty": 1,
+        "unit_rate": 650,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 650.0
+      },
+      {
+        "id": "L15",
+        "code": "kuchnia_meble",
+        "qty": 1.8,
+        "unit_rate": 900,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1620.0
+      },
+      {
+        "id": "L16",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L17",
+        "code": "punkt_el_przerobka",
+        "qty": 2,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 240.0
+      },
+      {
+        "id": "L18",
+        "code": "custom_silikonowanie",
+        "qty": 2,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      }
+    ],
+    "labour": 12330.3,
+    "discount": 0.0,
+    "trips": 5,
+    "logistics": 300,
+    "total_unrounded": 12630.3,
+    "total": 12650,
+    "price_band_pln": [
+      11385,
+      14547
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "Wladyslawowo w zasiegu; rozwazyc doplate za dojazd"
+  ]
+}

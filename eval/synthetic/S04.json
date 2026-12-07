@@ -1,0 +1,410 @@
+{
+  "case_id": "S04",
+  "title": "Fixly: kamienica Wrzeszcz, lazienka 6 m2, skuwanie, krzywe sciany",
+  "tests": [
+    "stary budynek -> skuwanie + wywoz + wyrownanie",
+    "modyfikator no_lift_demolition (2 pietro bez windy)",
+    "nieznany stan rur -> bruzdy",
+    "krzywe sciany -> pozycja custom",
+    "wanna zostaje (bez strefy walk-in)"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Remont łazienki\nDzielnica: Gdańsk Wrzeszcz\nDo zmiany: Łazienka\nPowierzchnia: 6 m2\nProjekt: Nie\nDodatkowe informacje: stara kamienica\n\nDzień dobry, remont łazienki w kamienicy, II piętro bez windy, ok. 6 m2 (2,4 x 2,5). Do skucia stare kafelki z podłogi i ścian, ściany są mocno krzywe, tynk miejscami odpada. Nie wiem w jakim stanie są rury, pewnie jeszcze stare. Wanna zostaje, nowe płytki do ok. 2 m, WC kompakt zostaje, pralka w łazience. Prosiłbym o wycenę robocizny.\nPozdrawiam, Paweł",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Paweł"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Wrzeszcz",
+    "distance_km": 7
+  },
+  "signals": {
+    "building_state": "old_tenement",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "II pietro, brak windy",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 6.0,
+      "dims": {
+        "width_m": 2.4,
+        "depth_m": 2.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "skuwanie_plytek",
+      "qty": 24.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga 6.0 + sciany do 2.0 m 18.0"
+    },
+    {
+      "id": "L02",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "1 kpl"
+    },
+    {
+      "id": "L03",
+      "code": "custom_wyrownanie_scian",
+      "qty": 24.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "sciany krzywe, 24.9 m2",
+      "price_pln": 70,
+      "note": "Wyrownanie krzywych scian, cena orientacyjna 70 zl/m2."
+    },
+    {
+      "id": "L04",
+      "code": "wylewka",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga po skuciu, wyrownanie"
+    },
+    {
+      "id": "L05",
+      "code": "gruntowanie",
+      "qty": 36.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_podloga",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2.4 x 2.5"
+    },
+    {
+      "id": "L07",
+      "code": "plytki_sciana",
+      "qty": 24.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "cala lazienka w plytkach do sufitu"
+    },
+    {
+      "id": "L08",
+      "code": "hydroizolacja",
+      "qty": 11.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + sciany przy wannie ~5.0"
+    },
+    {
+      "id": "L09",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "obudowa wanny"
+    },
+    {
+      "id": "L10",
+      "code": "punkt_wodkan",
+      "qty": 4,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "rury nieznane: WC, umywalka, wanna, pralka - bruzdy i ukrycie"
+    },
+    {
+      "id": "L11",
+      "code": "punkt_el_przerobka",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "swiatlo + gniazdo"
+    },
+    {
+      "id": "L12",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L13",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie, uchwyty"
+    },
+    {
+      "id": "L15",
+      "code": "malowanie_2x",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "tylko sufit"
+    },
+    {
+      "id": "L16",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [
+    {
+      "modifier": "no_lift_demolition",
+      "applies_to_line_ids": [
+        "L01",
+        "L02"
+      ],
+      "reason": "Prace rozbiorcze na pietrze >= 2 bez windy (no_lift_demolition x1.15)."
+    }
+  ],
+  "expected_assumptions": [
+    {
+      "rule": "old_building",
+      "text_for_client": "Skucie starych płytek z podłogi i ścian, wywóz gruzu.",
+      "reason": "Stara kamienica."
+    },
+    {
+      "rule": "wall_leveling",
+      "text_for_client": "Wyrównanie krzywych ścian pod płytki i malowanie.",
+      "reason": "Klient: ściany mocno krzywe."
+    },
+    {
+      "rule": "pipes_unknown",
+      "text_for_client": "Przeróbka punktów wod-kan z bruzdowaniem i ukryciem rur (4 punkty).",
+      "reason": "Nieznany stan rur."
+    },
+    {
+      "rule": "floor_leveling",
+      "text_for_client": "Wylewka samopoziomująca po skuciu podłogi.",
+      "reason": "Stary budynek, podłoga po demontażu."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłogi i ścian przy wannie.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "pipes_replace_full_reno",
+      "text_for_client": "Zakładamy wymianę rur w łazience (nowe podejścia wod-kan).",
+      "reason": "Przy remoncie od zera stare rury wymienia sie prawie zawsze."
+    },
+    {
+      "rule": "plaster_full_repair",
+      "text_for_client": "Zakładamy naprawę tynku na całych ścianach.",
+      "reason": "Klient pisze, ze tynk odchodzi."
+    },
+    {
+      "rule": "full_tiling_default",
+      "text_for_client": "Zakładamy płytki na wszystkich ścianach do sufitu.",
+      "reason": "Standard, o ile klient nie chce inaczej."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy pod płytkami jest podłoga betonowa czy drewniana?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "skuwanie_plytek",
+        "qty": 24.0,
+        "unit_rate": 75,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 2070.0
+      },
+      {
+        "id": "L02",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 345.0
+      },
+      {
+        "id": "L03",
+        "code": "custom_wyrownanie_scian",
+        "qty": 24.9,
+        "unit_rate": 70,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1743.0
+      },
+      {
+        "id": "L04",
+        "code": "wylewka",
+        "qty": 6.0,
+        "unit_rate": 52,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 312.0
+      },
+      {
+        "id": "L05",
+        "code": "gruntowanie",
+        "qty": 36.9,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 295.2
+      },
+      {
+        "id": "L06",
+        "code": "plytki_podloga",
+        "qty": 6.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1140.0
+      },
+      {
+        "id": "L07",
+        "code": "plytki_sciana",
+        "qty": 24.9,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4233.0
+      },
+      {
+        "id": "L08",
+        "code": "hydroizolacja",
+        "qty": 11.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 495.0
+      },
+      {
+        "id": "L09",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L10",
+        "code": "punkt_wodkan",
+        "qty": 4,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1400.0
+      },
+      {
+        "id": "L11",
+        "code": "punkt_el_przerobka",
+        "qty": 2,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 240.0
+      },
+      {
+        "id": "L12",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L13",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L15",
+        "code": "malowanie_2x",
+        "qty": 6.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 150.0
+      },
+      {
+        "id": "L16",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 14418.2,
+    "discount": 0.0,
+    "trips": 5,
+    "logistics": 300,
+    "total_unrounded": 14718.2,
+    "total": 14700,
+    "price_band_pln": [
+      13230,
+      16905
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "rury do wymiany, tynk calosciowo, gruz drozej bez windy (modyfikator jest)"
+  ]
+}

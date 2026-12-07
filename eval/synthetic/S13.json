@@ -1,0 +1,662 @@
+{
+  "case_id": "S13",
+  "title": "Email: dom w Gdyni, dwie lazienki, przypisanie pozycji do pomieszczen",
+  "tests": [
+    "wiele pomieszczen mokrych w jednym dokumencie",
+    "pozycje per pomieszczenie (room)",
+    "przeniesienie pralki",
+    "bateria podtynkowa",
+    "dom w stanie deweloperskim"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry,\n\nbudujemy dom w Gdyni Orłowie, jesteśmy na etapie stanu deweloperskiego (SSZ po instalacjach). Potrzebujemy wykończenia dwóch łazienek.\n\nŁazienka na parterze 2,5 x 1,8 m: prysznic walk-in z odpływem liniowym i szkłem, WC podwieszane, pralka (teraz podłączona w kotłowni, chcemy ją tutaj, więc woda i odpływ do przeniesienia). Płytki do sufitu.\n\nŁazienka na piętrze 3,2 x 2,5 m: prysznic walk-in z odpływem liniowym i deszczownicą podtynkową, wanna w zabudowie, WC podwieszane. Płytki do sufitu.\n\nGres 60x60 podłoga, 30x90 ściany (przepraszam, 30x90 to dłuższy bok 90 cm, więc chyba bez dopłaty). Sufity do pomalowania. Termin: do końca kwietnia.\n\nPozdrawiam,\nMichał Sadowski\n+48 500 000 106",
+    "attachments_described": [
+      "rzut parteru i piętra z zaznaczonymi łazienkami i wymiarami"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Michał Sadowski"
+    ],
+    "signature": [],
+    "phones": [
+      "+48 500 000 106"
+    ],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdynia",
+    "district": "Orłowo",
+    "distance_km": 22
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "do końca kwietnia",
+    "purpose": "own",
+    "floor_and_lift": "parter i piętro (schody betonowe)",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka parter",
+      "wet": true,
+      "floor_area_m2": 4.5,
+      "dims": {
+        "width_m": 2.5,
+        "depth_m": 1.8,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Łazienka piętro",
+      "wet": true,
+      "floor_area_m2": 8.0,
+      "dims": {
+        "width_m": 3.2,
+        "depth_m": 2.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 30.6,
+      "unit": "m2",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L02",
+      "code": "gruntowanie",
+      "qty": 45.2,
+      "unit": "m2",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L03",
+      "code": "plytki_podloga",
+      "qty": 4.5,
+      "unit": "m2",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "2.5 x 1.8"
+    },
+    {
+      "id": "L04",
+      "code": "plytki_podloga",
+      "qty": 8.0,
+      "unit": "m2",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "3.2 x 2.5"
+    },
+    {
+      "id": "L05",
+      "code": "plytki_sciana",
+      "qty": 21.6,
+      "unit": "m2",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "do sufitu"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_sciana",
+      "qty": 29.2,
+      "unit": "m2",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "do sufitu"
+    },
+    {
+      "id": "L07",
+      "code": "hydroizolacja",
+      "qty": 9.9,
+      "unit": "m2",
+      "room": "Łazienka parter",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica"
+    },
+    {
+      "id": "L08",
+      "code": "hydroizolacja",
+      "qty": 17.0,
+      "unit": "m2",
+      "room": "Łazienka piętro",
+      "assumed": true,
+      "derivation": "podloga + prysznic + wanna"
+    },
+    {
+      "id": "L09",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L10",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L11",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L12",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L13",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L14",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L15",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L16",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L17",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "stelaz"
+    },
+    {
+      "id": "L18",
+      "code": "zabudowa_plyty",
+      "qty": 2,
+      "unit": "kpl",
+      "room": "Łazienka piętro",
+      "assumed": true,
+      "derivation": "stelaz + obudowa wanny"
+    },
+    {
+      "id": "L19",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L20",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L21",
+      "code": "przeniesienie_pralki",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "pralka z kotlowni do lazienki parter"
+    },
+    {
+      "id": "L22",
+      "code": "bateria_podtynkowa",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "deszczownica podtynkowa na pietrze"
+    },
+    {
+      "id": "L23",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka parter",
+      "assumed": true,
+      "derivation": "stan dev., korekta"
+    },
+    {
+      "id": "L24",
+      "code": "punkt_wodkan",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka piętro",
+      "assumed": true,
+      "derivation": "prysznic + wanna"
+    },
+    {
+      "id": "L25",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka parter",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L26",
+      "code": "otwor_w_plytce",
+      "qty": 4,
+      "unit": "szt",
+      "room": "Łazienka piętro",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L27",
+      "code": "malowanie_2x",
+      "qty": 4.5,
+      "unit": "m2",
+      "room": "Łazienka parter",
+      "assumed": false,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L28",
+      "code": "malowanie_2x",
+      "qty": 8.0,
+      "unit": "m2",
+      "room": "Łazienka piętro",
+      "assumed": false,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L29",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka parter",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    },
+    {
+      "id": "L30",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka piętro",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "developer_state",
+      "text_for_client": "Brak prac rozbiórkowych w obu łazienkach.",
+      "reason": "Dom w stanie deweloperskim."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłóg i stref prysznicowych w obu łazienkach.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "per_room",
+      "text_for_client": "Pozycje wyceniane osobno dla każdej łazienki.",
+      "reason": "Dwa pomieszczenia mokre."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy dokumentacja instalacji przewiduje już punkty wod-kan w miejscach docelowych?",
+    "Czy wymiana/przeniesienie pralki dotyczy tylko zasilania i odpływu (bez kucia stropu)?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 30.6,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 244.8
+      },
+      {
+        "id": "L02",
+        "code": "gruntowanie",
+        "qty": 45.2,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 361.6
+      },
+      {
+        "id": "L03",
+        "code": "plytki_podloga",
+        "qty": 4.5,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 855.0
+      },
+      {
+        "id": "L04",
+        "code": "plytki_podloga",
+        "qty": 8.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1520.0
+      },
+      {
+        "id": "L05",
+        "code": "plytki_sciana",
+        "qty": 21.6,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3672.0
+      },
+      {
+        "id": "L06",
+        "code": "plytki_sciana",
+        "qty": 29.2,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4964.0
+      },
+      {
+        "id": "L07",
+        "code": "hydroizolacja",
+        "qty": 9.9,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 445.5
+      },
+      {
+        "id": "L08",
+        "code": "hydroizolacja",
+        "qty": 17.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 765.0
+      },
+      {
+        "id": "L09",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L10",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L11",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L12",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L13",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L14",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L15",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L16",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L17",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L18",
+        "code": "zabudowa_plyty",
+        "qty": 2,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1600.0
+      },
+      {
+        "id": "L19",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L20",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L21",
+        "code": "przeniesienie_pralki",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L22",
+        "code": "bateria_podtynkowa",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L23",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L24",
+        "code": "punkt_wodkan",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 700.0
+      },
+      {
+        "id": "L25",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L26",
+        "code": "otwor_w_plytce",
+        "qty": 4,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 260.0
+      },
+      {
+        "id": "L27",
+        "code": "malowanie_2x",
+        "qty": 4.5,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 112.5
+      },
+      {
+        "id": "L28",
+        "code": "malowanie_2x",
+        "qty": 8.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      },
+      {
+        "id": "L29",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      },
+      {
+        "id": "L30",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 24045.4,
+    "discount": 1202.27,
+    "trips": 9,
+    "logistics": 540,
+    "total_unrounded": 23383.13,
+    "total": 23400,
+    "price_band_pln": [
+      21060,
+      26910
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

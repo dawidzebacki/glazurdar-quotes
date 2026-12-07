@@ -1,0 +1,39 @@
+{{ greeting }}
+
+W odpowiedzi na {{ your }} zgłoszenie dotyczące {{ scope_short }}{% if area %} ({{ area }} m2){% endif %}{% if place %} {{ place }}{% endif %}, przygotowałem wstępny, szacunkowy kosztorys prac. Zakres obejmuje {{ works_list }}.
+
+Wstępny koszt robocizny za całość prac wynosi: {{ total }} zł.
+{% if variants or options %}
+
+{% for v in variants %}
+{{ v }}
+{% endfor %}
+{% for o in options %}
+{{ o }}
+{% endfor %}
+{% endif %}
+
+Przyjęte założenia (proszę dać znać, jeśli coś się nie zgadza):
+{% for a in assumptions %}
+- {{ a }}
+{% endfor %}
+
+Ważne informacje organizacyjne:
+{% for t in terms %}
+- {{ t }}
+{% endfor %}
+{% if rate_lines %}
+
+{% for r in rate_lines %}
+{{ r }}
+{% endfor %}
+{% endif %}
+
+{% if deadline %}
+{{ deadline }}
+
+{% endif %}
+Jeżeli taka forma współpracy {{ your_short }} odpowiada, zapraszam do kontaktu.
+
+Pozdrawiam serdecznie,
+{{ signature }}

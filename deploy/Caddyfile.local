@@ -1,0 +1,9 @@
+# Local only: plain HTTP on localhost, no certificates.
+{
+	auto_https off
+}
+
+:80 {
+	encode zstd gzip
+	reverse_proxy web:3000
+}

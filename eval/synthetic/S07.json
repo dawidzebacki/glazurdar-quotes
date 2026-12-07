@@ -1,0 +1,185 @@
+{
+  "case_id": "S07",
+  "title": "Fixly: kuchnia, plytki nad blatem, 3 gniazda, montaz kuchni IKEA 3,2 mb",
+  "tests": [
+    "maly zakres, kilka pozycji",
+    "pas_nad_blatem jako kpl",
+    "przeniesienie gniazd",
+    "kuchnia_meble w mb"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "fixly",
+    "inquiry_text": "Usługa: Montaż kuchni\nDzielnica: Gdańsk Chełm\nDo zmiany: Kuchnia\nPowierzchnia: kuchnia 8 m2\nProjekt: Nie\nDodatkowe informacje: kuchnia z IKEA, już w paczkach\n\nHej. Kuchnia z IKEA około 3,2 mb zabudowy, leży w paczkach. Do zrobienia: przesunięcie 3 gniazd (teraz są w złych miejscach), płytki nad blatem (metro 7,5 x 15, kupione), montaż kuchni. Mieszkanie w bloku z 2016, parter. Mogę zacząć w przyszłym tygodniu, żadnego pośpiechu.\nAdam, +48 500 000 103",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [
+      "Adam"
+    ],
+    "email_sender": [],
+    "signature": [],
+    "phones": [
+      "+48 500 000 103"
+    ],
+    "emails": []
+  },
+  "location": {
+    "city": "Gdańsk",
+    "district": "Chełm",
+    "distance_km": 9
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "bez pośpiechu",
+    "purpose": "own",
+    "floor_and_lift": "parter",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Kuchnia",
+      "wet": false,
+      "floor_area_m2": 8.0,
+      "dims": null,
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "pas_nad_blatem",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Kuchnia",
+      "assumed": false,
+      "derivation": "plytki nad blatem (kpl)"
+    },
+    {
+      "id": "L02",
+      "code": "punkt_el_nowy",
+      "qty": 3,
+      "unit": "pkt",
+      "room": "Kuchnia",
+      "assumed": false,
+      "derivation": "przeniesienie 3 gniazd z bruzda"
+    },
+    {
+      "id": "L03",
+      "code": "osprzet_bialy_montaz",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Kuchnia",
+      "assumed": false,
+      "derivation": "montaz gniazd z ramka po plytkowaniu"
+    },
+    {
+      "id": "L04",
+      "code": "kuchnia_meble",
+      "qty": 3.2,
+      "unit": "mb",
+      "room": "Kuchnia",
+      "assumed": false,
+      "derivation": "zabudowa paczkowa ok. 3.2 mb"
+    },
+    {
+      "id": "L05",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Kuchnia",
+      "assumed": true,
+      "derivation": "Silikonowanie pasa nad blatem.",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "socket_move",
+      "text_for_client": "Przeniesienie gniazd z bruzdą i ponowny montaż osprzętu po płytkowaniu.",
+      "reason": "Gniazda w złych miejscach."
+    },
+    {
+      "rule": "backsplash",
+      "text_for_client": "Płytki nad blatem jako jedna pozycja ryczałtowa (do 3,2 mb blatu).",
+      "reason": "Standardowy pas nad blatem."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy pod blatem ma być wymieniona/przeniesiona woda i odpływ?",
+    "Czy ściana pod płytki jest równa (gotowa), czy trzeba wyrównać?",
+    "Jaka wysokość pasa płytek (do szafek czy do sufitu)?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "pas_nad_blatem",
+        "qty": 1,
+        "unit_rate": 650,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 650.0
+      },
+      {
+        "id": "L02",
+        "code": "punkt_el_nowy",
+        "qty": 3,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 570.0
+      },
+      {
+        "id": "L03",
+        "code": "osprzet_bialy_montaz",
+        "qty": 3,
+        "unit_rate": 20,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 60.0
+      },
+      {
+        "id": "L04",
+        "code": "kuchnia_meble",
+        "qty": 3.2,
+        "unit_rate": 900,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2880.0
+      },
+      {
+        "id": "L05",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 4360.0,
+    "discount": 0.0,
+    "trips": 2,
+    "logistics": 120,
+    "total_unrounded": 4480.0,
+    "total": 4500,
+    "price_band_pln": [
+      4050,
+      5175
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "case_id": "S15",
+  "title": "Notatka telefoniczna Dariusza: Slupsk, wanna -> prysznic, 3 pietro bez windy",
+  "tests": [
+    "tekst skrotowy, notatki wykonawcy",
+    "no_lift_demolition (3 pietro)",
+    "odleglosc ~115 km (flaga poza modelem)",
+    "wanna na prysznic -> spadki, odplyw, kabina",
+    "PII w notatce"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "phone_notes",
+    "inquiry_text": "Tel. 03.12, p. Henryk Kruk +48 500 000 107\nSłupsk, łaz. 6 m, płytki do sufitu, wanna -> prysznic (walk-in?), stary blok, 3p bez windy. WC bez zmian. Rury ? nie wie. Pralka w łazience zostaje. Wymiary ok 2,4 x 2,5. Płytki jego, 60x60.",
+    "attachments_described": []
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [],
+    "signature": [
+      "Henryk Kruk"
+    ],
+    "phones": [
+      "+48 500 000 107"
+    ],
+    "emails": []
+  },
+  "location": {
+    "city": "Słupsk",
+    "district": "Słupsk",
+    "distance_km": 115
+  },
+  "signals": {
+    "building_state": "prl_block",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "brak informacji",
+    "purpose": "own",
+    "floor_and_lift": "3 piętro, brak windy",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 6.0,
+      "dims": {
+        "width_m": 2.4,
+        "depth_m": 2.5,
+        "known": false
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "custom_demontaz_wanny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "demontaz starej wanny",
+      "price_pln": 150,
+      "note": "Demontaz wanny, brak w katalogu."
+    },
+    {
+      "id": "L02",
+      "code": "skuwanie_plytek",
+      "qty": 24.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + sciany do 2.0 m"
+    },
+    {
+      "id": "L03",
+      "code": "wywoz_gruzu",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "1 kpl, znoszenie 3 pietra"
+    },
+    {
+      "id": "L04",
+      "code": "posadzka_szpachla",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stary blok: szlif/szpachla podlogi"
+    },
+    {
+      "id": "L05",
+      "code": "gruntowanie",
+      "qty": 36.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sciany + podloga + sufit"
+    },
+    {
+      "id": "L06",
+      "code": "plytki_podloga",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2.4 x 2.5"
+    },
+    {
+      "id": "L07",
+      "code": "plytki_sciana",
+      "qty": 24.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "do sufitu"
+    },
+    {
+      "id": "L08",
+      "code": "hydroizolacja",
+      "qty": 12.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + strefa prysznica"
+    },
+    {
+      "id": "L09",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "walk-in zalozony"
+    },
+    {
+      "id": "L10",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "wanna -> prysznic"
+    },
+    {
+      "id": "L11",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L12",
+      "code": "punkt_wodkan",
+      "qty": 3,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "rury nieznane: bruzdy, wanna->prysznic, umywalka, pralka"
+    },
+    {
+      "id": "L13",
+      "code": "punkt_el_przerobka",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "swiatlo + gniazdo"
+    },
+    {
+      "id": "L14",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "umywalka + baterie, WC bez zmian"
+    },
+    {
+      "id": "L15",
+      "code": "otwor_w_plytce",
+      "qty": 3,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L16",
+      "code": "malowanie_2x",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "sufit"
+    },
+    {
+      "id": "L17",
+      "code": "custom_silikonowanie",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "Silikonowanie (fuga wliczona w stawki plytek).",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [
+    {
+      "modifier": "no_lift_demolition",
+      "applies_to_line_ids": [
+        "L02",
+        "L03"
+      ],
+      "reason": "Prace rozbiorcze na pietrze >= 2 bez windy (no_lift_demolition x1.15)."
+    }
+  ],
+  "expected_assumptions": [
+    {
+      "rule": "old_building",
+      "text_for_client": "Skucie starych płytek (podłoga + ściany do ok. 2 m), wywóz gruzu ze zniesieniem z 3. piętra.",
+      "reason": "Stary blok, 3 piętro bez windy."
+    },
+    {
+      "rule": "shower_swap",
+      "text_for_client": "Likwidacja wanny, spadki, odpływ liniowy i szklana ścianka walk-in.",
+      "reason": "Wanna na prysznic."
+    },
+    {
+      "rule": "pipes_unknown",
+      "text_for_client": "Przeróbka 3 punktów wod-kan z bruzdowaniem.",
+      "reason": "Klient nie zna stanu rur."
+    },
+    {
+      "rule": "floor_prep",
+      "text_for_client": "Przygotowanie podłogi (szlif, szpachla na zero).",
+      "reason": "Stary blok."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy prysznic ma być walk-in z odpływem liniowym, czy z brodzikiem?",
+    "Czy rury (woda, kanalizacja) wymieniamy?"
+  ],
+  "out_of_scope": [
+    "Dojazd ~115 km (brak modyfikatora odległości w katalogu - decyzja Dariusza)."
+  ],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "custom_demontaz_wanny",
+        "qty": 1,
+        "unit_rate": 150,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 150.0
+      },
+      {
+        "id": "L02",
+        "code": "skuwanie_plytek",
+        "qty": 24.0,
+        "unit_rate": 75,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 2070.0
+      },
+      {
+        "id": "L03",
+        "code": "wywoz_gruzu",
+        "qty": 1,
+        "unit_rate": 300,
+        "modifier_factor": 1.15,
+        "profile_multiplier": 1.0,
+        "value": 345.0
+      },
+      {
+        "id": "L04",
+        "code": "posadzka_szpachla",
+        "qty": 6.0,
+        "unit_rate": 33,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 198.0
+      },
+      {
+        "id": "L05",
+        "code": "gruntowanie",
+        "qty": 36.9,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 295.2
+      },
+      {
+        "id": "L06",
+        "code": "plytki_podloga",
+        "qty": 6.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1140.0
+      },
+      {
+        "id": "L07",
+        "code": "plytki_sciana",
+        "qty": 24.9,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4233.0
+      },
+      {
+        "id": "L08",
+        "code": "hydroizolacja",
+        "qty": 12.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 540.0
+      },
+      {
+        "id": "L09",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L10",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L11",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L12",
+        "code": "punkt_wodkan",
+        "qty": 3,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1050.0
+      },
+      {
+        "id": "L13",
+        "code": "punkt_el_przerobka",
+        "qty": 2,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 240.0
+      },
+      {
+        "id": "L14",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L15",
+        "code": "otwor_w_plytce",
+        "qty": 3,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 195.0
+      },
+      {
+        "id": "L16",
+        "code": "malowanie_2x",
+        "qty": 6.0,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 150.0
+      },
+      {
+        "id": "L17",
+        "code": "custom_silikonowanie",
+        "qty": 1,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 200.0
+      }
+    ],
+    "labour": 13006.2,
+    "discount": 0.0,
+    "trips": 5,
+    "logistics": 300,
+    "total_unrounded": 13306.2,
+    "total": 13300,
+    "price_band_pln": [
+      11970,
+      15295
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  },
+  "review_notes": [
+    "dojazd: Dariusz mieszka w Slupsku, najwiecej pracy w Trojmiescie; zasada doplaty za dojazd do decyzji"
+  ]
+}

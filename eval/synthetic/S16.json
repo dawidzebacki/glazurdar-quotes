@@ -1,0 +1,858 @@
+{
+  "case_id": "S16",
+  "title": "Email: dom 85 m2, pelne wykonczenie, rabat wolumenowy",
+  "tests": [
+    "duzy zakres, praca > 20000 zl -> rabat 5%",
+    "logistyka z duzej liczby wyjazdow",
+    "wiele pomieszczen i typow podlog",
+    "gzymsy, listwy, drzwi, kuchnia"
+  ],
+  "labels_status": "reviewed_by_dawid",
+  "source": {
+    "channel": "email",
+    "inquiry_text": "Dzień dobry Panie Dariuszu,\n\nPolecił mi Pana kolega z budowy. Budujemy dom jednorodzinny 85 m2 użytkowej w Pruszczu Gdańskim, instalacje gotowe, tynki zrobione, stan deweloperski. Chcemy zlecić jednej ekipie całe wykończenie robocizną:\n\n- gładź na ścianach i malowanie ścian i sufitów w całym domu,\n- winyl klejony w salonie, sypialniach i korytarzu (razem ok. 66 m2), listwy MDF,\n- gzymsy w salonie na obwodzie (ok. 24 mb), malowane,\n- płytki: łazienka 2,4 x 2,5 (walk-in, do sufitu), WC 2 x 2 (podłoga i lamperia 1,2 m), wiatrołap i pomieszczenie gospodarcze (tylko podłoga),\n- kuchnia w salonie: płytki nad blatem, montaż zabudowy 4,2 mb, przyłącza,\n- montaż 7 drzwi, 14 lamp i ok. 30 gniazd/łączników.\n\nWymiary pomieszczeń w załączonym rzucie. Termin do końca marca.\n\nPozdrawiam\nStanisław Pawlak\n+48 500 000 108\ns.pawlak@example.com",
+    "attachments_described": [
+      "rzut domu z wymiarami pomieszczeń: salon z kuchnią 6,0 x 6,0, sypialnie 3,4 x 3,5 i 3,0 x 3,5, korytarz 1,6 x 5,0, łazienka 2,4 x 2,5, WC 2,0 x 2,0, wiatrołap 2,2 x 2,5, gospodarcze 1,5 x 2,0"
+    ]
+  },
+  "known_names": {
+    "fixly_header": [],
+    "email_sender": [
+      "Stanisław Pawlak <s.pawlak@example.com>"
+    ],
+    "signature": [],
+    "phones": [
+      "+48 500 000 108"
+    ],
+    "emails": [
+      "s.pawlak@example.com"
+    ]
+  },
+  "location": {
+    "city": "Pruszcz Gdański",
+    "district": "Pruszcz Gdański",
+    "distance_km": 15
+  },
+  "signals": {
+    "building_state": "developer",
+    "has_design_project": false,
+    "visualisations": false,
+    "urgency": "do konca marca",
+    "purpose": "own",
+    "floor_and_lift": "dom parterowy",
+    "client_budget_signal": "brak sygnalu",
+    "profile_expected": "standard"
+  },
+  "rooms": [
+    {
+      "name": "Salon z kuchnią",
+      "wet": false,
+      "floor_area_m2": 36.0,
+      "dims": {
+        "width_m": 6.0,
+        "depth_m": 6.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia 1",
+      "wet": false,
+      "floor_area_m2": 11.9,
+      "dims": {
+        "width_m": 3.4,
+        "depth_m": 3.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Sypialnia 2",
+      "wet": false,
+      "floor_area_m2": 10.5,
+      "dims": {
+        "width_m": 3.0,
+        "depth_m": 3.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Korytarz",
+      "wet": false,
+      "floor_area_m2": 8.0,
+      "dims": {
+        "width_m": 1.6,
+        "depth_m": 5.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Pomieszczenie gospodarcze",
+      "wet": false,
+      "floor_area_m2": 3.0,
+      "dims": {
+        "width_m": 1.5,
+        "depth_m": 2.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Wiatrołap",
+      "wet": false,
+      "floor_area_m2": 5.5,
+      "dims": {
+        "width_m": 2.2,
+        "depth_m": 2.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "WC",
+      "wet": true,
+      "floor_area_m2": 4.0,
+      "dims": {
+        "width_m": 2.0,
+        "depth_m": 2.0,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    },
+    {
+      "name": "Łazienka",
+      "wet": true,
+      "floor_area_m2": 6.0,
+      "dims": {
+        "width_m": 2.4,
+        "depth_m": 2.5,
+        "known": true
+      },
+      "height_m": {
+        "value": 2.7,
+        "assumed": true
+      }
+    }
+  ],
+  "expected_scope_codes": [
+    {
+      "id": "L01",
+      "code": "gruntowanie",
+      "qty": 347.3,
+      "unit": "m2",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "sciany+sufity pokoi, WC i lazienka"
+    },
+    {
+      "id": "L02",
+      "code": "gladz",
+      "qty": 219.5,
+      "unit": "m2",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "sciany pokoi + sciany WC ponad plytkami"
+    },
+    {
+      "id": "L03",
+      "code": "malowanie_2x",
+      "qty": 304.4,
+      "unit": "m2",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "sciany + sufity + WC + sufit lazienki"
+    },
+    {
+      "id": "L04",
+      "code": "posadzka_szpachla",
+      "qty": 66.4,
+      "unit": "m2",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "pod winyl: salon, sypialnie, korytarz"
+    },
+    {
+      "id": "L05",
+      "code": "winyl_klejony",
+      "qty": 66.4,
+      "unit": "m2",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "salon, sypialnie, korytarz"
+    },
+    {
+      "id": "L06",
+      "code": "listwy_mdf",
+      "qty": 59.5,
+      "unit": "mb",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "obwody minus drzwi"
+    },
+    {
+      "id": "L07",
+      "code": "gzymsy_montaz",
+      "qty": 24.0,
+      "unit": "mb",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "obwod salonu 24 mb"
+    },
+    {
+      "id": "L08",
+      "code": "gzymsy_malowanie",
+      "qty": 24.0,
+      "unit": "mb",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "malowanie gzymsow"
+    },
+    {
+      "id": "L09",
+      "code": "drzwi_montaz",
+      "qty": 7,
+      "unit": "szt",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "7 drzwi wewnetrznych"
+    },
+    {
+      "id": "L10",
+      "code": "lampa",
+      "qty": 14,
+      "unit": "szt",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "14 lamp"
+    },
+    {
+      "id": "L11",
+      "code": "osprzet_bialy_montaz",
+      "qty": 30,
+      "unit": "szt",
+      "room": "Dom (wszystkie)",
+      "assumed": false,
+      "derivation": "30 gniazd i lacznikow"
+    },
+    {
+      "id": "L12",
+      "code": "plytki_podloga",
+      "qty": 5.5,
+      "unit": "m2",
+      "room": "Wiatrołap",
+      "assumed": false,
+      "derivation": "2.2 x 2.5"
+    },
+    {
+      "id": "L13",
+      "code": "plytki_podloga",
+      "qty": 3.0,
+      "unit": "m2",
+      "room": "Pomieszczenie gospodarcze",
+      "assumed": false,
+      "derivation": "1.5 x 2.0"
+    },
+    {
+      "id": "L14",
+      "code": "plytki_podloga",
+      "qty": 4.0,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": false,
+      "derivation": "2.0 x 2.0"
+    },
+    {
+      "id": "L15",
+      "code": "plytki_sciana",
+      "qty": 8.0,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": false,
+      "derivation": "lamperia do 1.2 m"
+    },
+    {
+      "id": "L16",
+      "code": "hydroizolacja",
+      "qty": 4.0,
+      "unit": "m2",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "podloga WC (strefa mokra)"
+    },
+    {
+      "id": "L17",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "WC",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L18",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "WC",
+      "assumed": false,
+      "derivation": "zabudowa"
+    },
+    {
+      "id": "L19",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "stelaz"
+    },
+    {
+      "id": "L20",
+      "code": "otwor_w_plytce",
+      "qty": 2,
+      "unit": "szt",
+      "room": "WC",
+      "assumed": true,
+      "derivation": "uchwyty"
+    },
+    {
+      "id": "L21",
+      "code": "plytki_podloga",
+      "qty": 6.0,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "2.4 x 2.5"
+    },
+    {
+      "id": "L22",
+      "code": "plytki_sciana",
+      "qty": 24.9,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "do sufitu"
+    },
+    {
+      "id": "L23",
+      "code": "hydroizolacja",
+      "qty": 13.2,
+      "unit": "m2",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "podloga + sciany strefy prysznica"
+    },
+    {
+      "id": "L24",
+      "code": "odplyw_liniowy",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L25",
+      "code": "spadki_prysznic",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "walk-in"
+    },
+    {
+      "id": "L26",
+      "code": "montaz_kabiny",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "scianka"
+    },
+    {
+      "id": "L27",
+      "code": "stelaz_wc",
+      "qty": 1,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "WC podwieszane"
+    },
+    {
+      "id": "L28",
+      "code": "zabudowa_plyty",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "zabudowa"
+    },
+    {
+      "id": "L29",
+      "code": "bialy_montaz_lazienka",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Łazienka",
+      "assumed": false,
+      "derivation": "komplet"
+    },
+    {
+      "id": "L30",
+      "code": "punkt_wodkan",
+      "qty": 1,
+      "unit": "pkt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "stan dev., korekta"
+    },
+    {
+      "id": "L31",
+      "code": "otwor_w_plytce",
+      "qty": 4,
+      "unit": "szt",
+      "room": "Łazienka",
+      "assumed": true,
+      "derivation": "baterie"
+    },
+    {
+      "id": "L32",
+      "code": "pas_nad_blatem",
+      "qty": 1,
+      "unit": "kpl",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "plytki nad blatem"
+    },
+    {
+      "id": "L33",
+      "code": "kuchnia_meble",
+      "qty": 4.2,
+      "unit": "mb",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "zabudowa 4.2 mb"
+    },
+    {
+      "id": "L34",
+      "code": "punkt_wodkan",
+      "qty": 2,
+      "unit": "pkt",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "zlew + zmywarka"
+    },
+    {
+      "id": "L35",
+      "code": "punkt_el_nowy",
+      "qty": 4,
+      "unit": "pkt",
+      "room": "Salon z kuchnią",
+      "assumed": false,
+      "derivation": "plyta, piekarnik, zmywarka, okap"
+    },
+    {
+      "id": "L36",
+      "code": "custom_silikonowanie",
+      "qty": 4,
+      "unit": "kpl",
+      "room": "Łazienka, WC, kuchnia, wiatrołap/gospodarcze",
+      "assumed": true,
+      "derivation": "Silikonowanie: lazienka, WC, kuchnia, podlogi wiatrolap/gospodarcze",
+      "price_pln": 200,
+      "note": "Zamiast fugowanie_silikon. Fuga jest w stawkach plytek."
+    }
+  ],
+  "expected_modifiers": [],
+  "expected_assumptions": [
+    {
+      "rule": "developer_state",
+      "text_for_client": "Bez prac rozbiórkowych; ściany po tynkach gruntowane i szpachlowane.",
+      "reason": "Stan deweloperski."
+    },
+    {
+      "rule": "wet_zone",
+      "text_for_client": "Hydroizolacja podłóg łazienki i WC oraz strefy prysznica.",
+      "reason": "Strefa mokra zawsze."
+    },
+    {
+      "rule": "skirting",
+      "text_for_client": "Listwy po obwodzie pomieszczeń z winylem minus drzwi.",
+      "reason": "Brak długości listew."
+    },
+    {
+      "rule": "volume_discount",
+      "text_for_client": "Przy dużym zakresie stosujemy rabat wolumenowy.",
+      "reason": "Robocizna powyżej 20 000 zł."
+    }
+  ],
+  "expected_open_questions": [
+    "Czy dom ma ogrzewanie podłogowe (wpływa na wylewkę/grunt pod winyl)?",
+    "Czy klient dostarcza materiały na plac budowy, czy zakupy robi Dariusz?"
+  ],
+  "out_of_scope": [],
+  "reference_price": {
+    "profile": "standard",
+    "lines": [
+      {
+        "id": "L01",
+        "code": "gruntowanie",
+        "qty": 347.3,
+        "unit_rate": 8,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2778.4
+      },
+      {
+        "id": "L02",
+        "code": "gladz",
+        "qty": 219.5,
+        "unit_rate": 60,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 13170.0
+      },
+      {
+        "id": "L03",
+        "code": "malowanie_2x",
+        "qty": 304.4,
+        "unit_rate": 25,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 7610.0
+      },
+      {
+        "id": "L04",
+        "code": "posadzka_szpachla",
+        "qty": 66.4,
+        "unit_rate": 33,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 2191.2
+      },
+      {
+        "id": "L05",
+        "code": "winyl_klejony",
+        "qty": 66.4,
+        "unit_rate": 75,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4980.0
+      },
+      {
+        "id": "L06",
+        "code": "listwy_mdf",
+        "qty": 59.5,
+        "unit_rate": 30,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1785.0
+      },
+      {
+        "id": "L07",
+        "code": "gzymsy_montaz",
+        "qty": 24.0,
+        "unit_rate": 42,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1008.0
+      },
+      {
+        "id": "L08",
+        "code": "gzymsy_malowanie",
+        "qty": 24.0,
+        "unit_rate": 15,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 360.0
+      },
+      {
+        "id": "L09",
+        "code": "drzwi_montaz",
+        "qty": 7,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3150.0
+      },
+      {
+        "id": "L10",
+        "code": "lampa",
+        "qty": 14,
+        "unit_rate": 120,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1680.0
+      },
+      {
+        "id": "L11",
+        "code": "osprzet_bialy_montaz",
+        "qty": 30,
+        "unit_rate": 20,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L12",
+        "code": "plytki_podloga",
+        "qty": 5.5,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1045.0
+      },
+      {
+        "id": "L13",
+        "code": "plytki_podloga",
+        "qty": 3.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 570.0
+      },
+      {
+        "id": "L14",
+        "code": "plytki_podloga",
+        "qty": 4.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 760.0
+      },
+      {
+        "id": "L15",
+        "code": "plytki_sciana",
+        "qty": 8.0,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1360.0
+      },
+      {
+        "id": "L16",
+        "code": "hydroizolacja",
+        "qty": 4.0,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 180.0
+      },
+      {
+        "id": "L17",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L18",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L19",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L20",
+        "code": "otwor_w_plytce",
+        "qty": 2,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 130.0
+      },
+      {
+        "id": "L21",
+        "code": "plytki_podloga",
+        "qty": 6.0,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 1140.0
+      },
+      {
+        "id": "L22",
+        "code": "plytki_sciana",
+        "qty": 24.9,
+        "unit_rate": 170,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 4233.0
+      },
+      {
+        "id": "L23",
+        "code": "hydroizolacja",
+        "qty": 13.2,
+        "unit_rate": 45,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 594.0
+      },
+      {
+        "id": "L24",
+        "code": "odplyw_liniowy",
+        "qty": 1,
+        "unit_rate": 450,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 450.0
+      },
+      {
+        "id": "L25",
+        "code": "spadki_prysznic",
+        "qty": 1,
+        "unit_rate": 400,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 400.0
+      },
+      {
+        "id": "L26",
+        "code": "montaz_kabiny",
+        "qty": 1,
+        "unit_rate": 550,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 550.0
+      },
+      {
+        "id": "L27",
+        "code": "stelaz_wc",
+        "qty": 1,
+        "unit_rate": 600,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 600.0
+      },
+      {
+        "id": "L28",
+        "code": "zabudowa_plyty",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L29",
+        "code": "bialy_montaz_lazienka",
+        "qty": 1,
+        "unit_rate": 800,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      },
+      {
+        "id": "L30",
+        "code": "punkt_wodkan",
+        "qty": 1,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 350.0
+      },
+      {
+        "id": "L31",
+        "code": "otwor_w_plytce",
+        "qty": 4,
+        "unit_rate": 65,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 260.0
+      },
+      {
+        "id": "L32",
+        "code": "pas_nad_blatem",
+        "qty": 1,
+        "unit_rate": 650,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 650.0
+      },
+      {
+        "id": "L33",
+        "code": "kuchnia_meble",
+        "qty": 4.2,
+        "unit_rate": 900,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 3780.0
+      },
+      {
+        "id": "L34",
+        "code": "punkt_wodkan",
+        "qty": 2,
+        "unit_rate": 350,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 700.0
+      },
+      {
+        "id": "L35",
+        "code": "punkt_el_nowy",
+        "qty": 4,
+        "unit_rate": 190,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 760.0
+      },
+      {
+        "id": "L36",
+        "code": "custom_silikonowanie",
+        "qty": 4,
+        "unit_rate": 200,
+        "modifier_factor": 1.0,
+        "profile_multiplier": 1.0,
+        "value": 800.0
+      }
+    ],
+    "labour": 61974.6,
+    "discount": 3098.73,
+    "trips": 21,
+    "logistics": 1260,
+    "total_unrounded": 60135.87,
+    "total": 60150,
+    "price_band_pln": [
+      54135,
+      69172
+    ],
+    "optional_lines": [],
+    "variants": [],
+    "note": "Draft. Logistics computed on labour before volume discount. Optional lines and variants are not in the total."
+  }
+}
